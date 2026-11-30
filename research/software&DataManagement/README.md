@@ -13,7 +13,7 @@ These notes cover software, tools, hardware and data management. They support th
 |---|---|
 | [Vibe-coding tools and agent environments](vibe-coding-tools-and-agent-environments.md) | The one canonical tool comparison: definitions, licences, model access, prices. Covers editors, terminal agents, cloud agents and the big survey names, including Claude Code, Copilot, Codex, Kiro, JetBrains, Gemini, Devin and Warp, plus Zed and AgentCraft. Checked 2026-11-24 |
 | [Structure and model quality](structure-vs-model-quality.md) | Wiki and harness background |
-| [Structure Example #2](Structure%20Example%20%232.md) | Hermes profiles, Obsidian, Karpathy LLM Wiki, Docker/VM separation levels |
+| [Structure Example for a shared knowledge base with several specialised agents](Structure%20Example%20for%20a%20shared%20knowledge%20base%20with%20several%20specialised%20agents.md) | Hermes profiles, Obsidian, Karpathy LLM Wiki, Docker/VM separation levels |
 | [Karpathy LLM wiki and OpenClaw](karpathy-llm-wiki-and-openclaw.md) | Wiki background |
 | [Obsidian and Joplin](obsidian-vs-joplin-hermes-llmwiki.md) | Store comparison |
 | [Obsidian and Nextcloud Collectives](llmwiki-obsidian-vs-nextcloud-collectives.md) | Optional store comparison |
