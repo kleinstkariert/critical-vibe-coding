@@ -43,6 +43,9 @@ Course research note: [ai brains critical thinking](../../research/ai-brains-cri
 | YouTube - Obsidian + Hermes wiki prep | https://www.youtube.com/watch?v=znj-WpMj1dI | Optional Hermes + Obsidian setup |
 | YouTube - *Why LLM Wiki* | https://www.youtube.com/watch?v=n4EVksU_EOs | Optional wiki concept hype (critique claims) |
 | arXiv HTML - *Incorporating Token Usage into Prompting Strategy Evaluation* | https://arxiv.org/html/2505.14880v1 | Prompt eval that counts tokens |
+| AI Builder Club - *AI Agents in 2026: Build, Deploy, and Scale* | https://www.aibuilderclub.com/blog/ai-agents | Beginner agent loop, tools, MCP, harness notes (*unverified lead*) |
+| Digital Loop - *Karpathy Agents Agency… LLM Operating System… MarTech* | https://digital-loop.com/en/blog/karpathy-agents-agency-autonomous-ai-systems-the-llm-operating-system-and-the-realignment-of-the-martech-stack | Secondary read of LLM-as-OS / AGENTS.md / wiki compiler (*unverified lead*) |
+| arXiv HTML - Steinder & Franke, *Towards an Agent Operating System* (2607.25076v1) | https://arxiv.org/html/2607.25076v1 | Agent-OS abstractions from classical/cloud OS; pairs with harness debate |
 | YouTube - *Is 16GB All You Need for Serious Local LLM?* | https://www.youtube.com/watch?v=i9mRnbdDYxk | Session 03 / local hardware |
 
 ## Bubble, economy, ecology, labour, regulation

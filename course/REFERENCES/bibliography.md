@@ -170,6 +170,7 @@ Appended 2026-10-18 after a URL check. The page loaded and the description match
 | Structure vs model quality (research check, SE + RAG) | [structure vs model quality](../../research/software&DataManagement/structure-vs-model-quality.md) |
 | Wadhwa et al. — context ~70% / parametric ~30% *in answers* (not productivity) | https://arxiv.org/abs/2409.08435 |
 | Fan et al. — harness design for coding agents (SWE-Bench / Terminal-Bench) | https://arxiv.org/abs/2609.20804 |
+| Steinder & Franke — *Towards an Agent Operating System* (arXiv:2607.25076) | https://arxiv.org/html/2607.25076v1 |
 | Scaffold effect — harness as hidden variable | https://arxiv.org/abs/2607.22585 |
 | Model–harness interactions (ranking reversals) | https://arxiv.org/abs/2610.00917 |
 | RepoFusion — repo context vs larger models | https://arxiv.org/abs/2306.10998 |
