@@ -1,11 +1,11 @@
 ---
-title: Agent. General skills and STE80
+title: Agent. General skills and STE90
 date: 2026-11-25
 status: current
 canonical: true
 ---
 
-# Agent. General skills and STE80
+# Agent. General skills and STE90
 
 No official Hermes skill slug for STE was found (not verified). Put STE rules in `AGENTS.md`. Human detail: [prompting guide §26](../../03-models-and-providers/prompting-guide-for-critical-vibe-coding.md#26-course-writing-default-ste80).
 
@@ -21,7 +21,7 @@ hermes skills install official/research/llm-wiki
 - Review third-party skills before install.
 - Hub docs: https://hermes-agent.nousresearch.com/docs/guides/work-with-skills
 
-## STE80 rules (write this way)
+## STE90 rules (write this way)
 
 - Short sentences. Active voice. One instruction per sentence.
 - Common words. One term for one concept.
@@ -30,7 +30,7 @@ hermes skills install official/research/llm-wiki
 - Prefer lists for steps.
 - State limits. Mark not verified when untested.
 - Keep each sentence near 20 words when practical.
-- About 80% ASD-STE100. Preserve code, paths, proper names.
+- About 90% ASD-STE100. Preserve code, paths, proper names.
 
 ## Put STE in AGENTS.md
 
@@ -38,7 +38,7 @@ Add a short block:
 
 ```markdown
 ## Writing
-Write replies and new course text in STE ~80%.
+Write replies and new course text in STE ~90%.
 No em dashes. Short sentences. Active voice.
 ```
 

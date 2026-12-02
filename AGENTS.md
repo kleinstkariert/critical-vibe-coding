@@ -14,7 +14,7 @@ Read this file before editing.
 - Prefer edits under `course/` for student-facing materials.
 - Do not rewrite the lecturer's authored overview prose in `course/PRACTICE/08-verification-and-provenance/local-llm-coding-with-hermes.md` unless the lecturer asks.
 - Do not use em dashes. Prefer short sentences, commas, or colons.
-- Aim for STE ~80% on new agent-written text.
+- Aim for STE ~90% on new agent-written text.
 
 ## Before you edit
 
