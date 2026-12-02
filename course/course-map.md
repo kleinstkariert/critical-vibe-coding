@@ -2,7 +2,7 @@
 title: Course map
 status: current
 canonical: true
-last_verified: 2026-11-25
+last_verified: 2026-12-02
 ---
 
 # Course map
@@ -64,7 +64,7 @@ Regenerate it with `python course/scripts/generate-course-map.py --verified-on Y
 |---|---|---|
 | [Agent. LLM Wiki and Obsidian](PRACTICE/01-harness-and-agents/agent-install/01-llm-wiki-and-obsidian.md) | current | true |
 | [Agent. AGENTS.md and safety](PRACTICE/01-harness-and-agents/agent-install/02-agents-md-and-safety.md) | current | true |
-| [Agent. General skills and STE80](PRACTICE/01-harness-and-agents/agent-install/03-general-skills-ste.md) | current | true |
+| [Agent. General skills and STE90](PRACTICE/01-harness-and-agents/agent-install/03-general-skills-ste.md) | current | true |
 | [Agent. vvvv skills and MCP](PRACTICE/01-harness-and-agents/agent-install/04-vvvv-skills-and-mcp.md) | current | true |
 | [Agent install pack](PRACTICE/01-harness-and-agents/agent-install/README.md) | current | true |
 | [Template. AGENTS.md for student projects](PRACTICE/01-harness-and-agents/agents-md-template.md) | current | true |
@@ -89,6 +89,7 @@ Regenerate it with `python course/scripts/generate-course-map.py --verified-on Y
 | [Academic AI in Austria — access for this course](PRACTICE/03-models-and-providers/academic-ai-austria.md) | current | true |
 | [Free cloud models for class](PRACTICE/03-models-and-providers/free-cloud-models-for-class.md) | current | true |
 | [How-to. Load one local model](PRACTICE/03-models-and-providers/howto-local-models.md) | current | true |
+| [Local runtimes in depth](PRACTICE/03-models-and-providers/local-runtimes-in-depth.md) | current | true |
 | [Model types and local model tiers](PRACTICE/03-models-and-providers/model-types-and-local-model-tiers.md) | current | true |
 | [prompting-guide-for-critical-vibe-coding](PRACTICE/03-models-and-providers/prompting-guide-for-critical-vibe-coding.md) | current | true |
 | [How-to — Local LLM hardware and software](PRACTICE/04-local-and-cloud/howto-local-llm-hardware.md) | current | true |

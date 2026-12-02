@@ -73,7 +73,7 @@ These words describe one idea from different sides: a model that costs less to r
 Why they matter for local use now:
 
 - A 16 GB card cannot hold a frontier model. It holds a 4-bit 9B to 12B file with room for context (section 2).
-- A local run has no per-token bill, no network wait, and no data that leaves the machine.
+- A local run has no per-token bill and no network wait when you stay on a local engine. Who may change or sell the runtime (MIT / Apache / proprietary): [licences](local-runtimes-in-depth.md#licenses).
 - Small models fit narrow jobs that you can check: sort, extract, rewrite, route. A common design is a small model first and a large model for the hard cases (westack.ai, below).
 - Agent work needs many tool calls and a long context. Small models do worse there (section 4 and the Tau2 numbers in section 2.2).
 

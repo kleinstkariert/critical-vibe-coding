@@ -14,9 +14,9 @@ last_verified: 2026-11-25
 
 # How-to. Load one local model (optional)
 
-*optional extension.* *not required for assessment.* The install guides use a free cloud model. A local model runs on your own computer. It needs no key and no card, and nothing leaves your computer after download. Do this after your first chat works, or at home. A download is about 2 to 20 GB.
+*optional extension.* The install guides use a free cloud model. A local model runs on your own computer. It needs no key and no card. On the Hermes Desktop Local Models path, inference stays on your machine after download. Ollama or LM Studio **cloud** modes, and binding Ollama to the LAN, can still send prompts off this computer: [privacy](local-runtimes-in-depth.md#privacy). Do this after your first chat works, or at home. A download is about 2 to 20 GB.
 
-Primary path: **Hermes Desktop → Settings → Providers → Local Models** (official docs, checked 25 Nov 2026). Ollama and LM Studio are alternates. CLI is advanced.
+Primary path: **Hermes Desktop → Settings → Providers → Local Models** (official docs, checked 25 Nov 2026). Ollama and LM Studio are alternates. CLI is advanced. Runtime map (Ollama, LM Studio, llama.cpp, vLLM): [local runtimes in depth](local-runtimes-in-depth.md#runtimes).
 
 Small models are weaker at agent work than large cloud models. They make more tool-call mistakes and lose a long task sooner. Why, and more models: [model types and local model tiers](model-types-and-local-model-tiers.md). Free cloud comparison: [free cloud models for class](free-cloud-models-for-class.md).
 
@@ -37,7 +37,7 @@ Pick a row at or below your memory. Sizes are download sizes from model pages (c
 | 16 GB | about 12 to 26B | Still tight for large MoE |
 | 24 GB | about 27B catalog row | Hermes catalog lists Qwen3.8 27B for this class of machine |
 
-Full Ollama / LM Studio id table (alternate path): see section 4.
+This table is the class picker. Rough GB-per-billion rule (not verified on class hardware): [memory](local-runtimes-in-depth.md#memory). Full Ollama / LM Studio id table (alternate path): see section 4.
 
 ## 3. Primary: Hermes Desktop Local Models
 
@@ -67,7 +67,7 @@ Use these only when you want a server Hermes did not manage, or when Local Model
 
 *technical suggestion*. This alternate order was not run on a real machine for this course (not verified).
 
-Hermes needs a context of at least 64,000 tokens for tool work. Models that Hermes Local Models loads get at least 64K. Ollama starts with 4,096 tokens when the card has less than 24 GB of VRAM, so you must raise it. A larger context needs more VRAM. Choose a file about 70% of your memory or smaller, then check the fit.
+Hermes needs a context of at least 64,000 tokens for tool work. Models that Hermes Local Models loads get at least 64K. Ollama starts with 4,096 tokens when the card has less than 24 GB of VRAM, so you must raise it. Ollama’s default bands by GPU memory: [context defaults](local-runtimes-in-depth.md#context-defaults). A larger context needs more VRAM. Choose a file about 70% of your memory or smaller, then check the fit.
 
 Example ids (checked 25 Nov 2026; Hermes did not test these with tools):
 
@@ -95,5 +95,6 @@ On the first reply, a local model can stay silent for minutes. Hermes sends a la
 - LM Studio and Hermes: https://lmstudio.ai/docs/integrations/hermes
 - Catalog file: https://github.com/NousResearch/hermes-agent/blob/main/hermes_cli/local_runtime/catalog.json
 - System Design Academy — Ollama vs LM Studio vs llama.cpp vs vLLM (plain-language local stack): https://www.systemdesign.academy/local-llm (*external guide*, checked 2 Dec 2026)
+- Depth page (privacy, context bands, runtimes, memory rule, licences): [local runtimes in depth](local-runtimes-in-depth.md)
 - Free cloud comparison: [free cloud models for class](free-cloud-models-for-class.md)
 - Hardware background: [local gpu hardware for llms](../../../research/software&DataManagement/local-gpu-hardware-for-llms.md)

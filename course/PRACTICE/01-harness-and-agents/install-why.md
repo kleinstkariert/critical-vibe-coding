@@ -41,11 +41,11 @@ System memory is the normal RAM in the computer. Offload means Hermes puts part 
 
 - Hermes needs at least 64,000 tokens of context for agent work with tools. It rejects smaller windows at start.
 - Models that Hermes loads itself (the Local Models page) get at least 64K context. Hermes chooses the context and memory placement. Hermes does not offer builds below 4-bit.
-- Ollama starts with 4,096 tokens when the card has less than 24 GB of VRAM. Raise it with `OLLAMA_CONTEXT_LENGTH=64000`, then check with `ollama ps`.
+- Ollama starts with 4,096 tokens when the card has less than 24 GB of VRAM. Raise it with `OLLAMA_CONTEXT_LENGTH=64000`, then check with `ollama ps`. Default bands by GPU memory: [context defaults](../03-models-and-providers/local-runtimes-in-depth.md#context-defaults).
 - In LM Studio, load with `lms load <model> --context-length 64000`. Add `--estimate-only` to see the memory estimate first.
 - If the model prints raw tool text instead of running the tool, the server is usually not set up for tool calls. The model is usually not the cause.
 
-A larger context needs more VRAM. The sources below give file sizes, not the VRAM at 64K context. That number is not verified. *technical suggestion*: choose a file about 70% of your VRAM or smaller, then read the fit label or the estimate.
+A larger context needs more VRAM. The sources below give file sizes, not the VRAM at 64K context. That number is not verified. *technical suggestion*: choose a file about 70% of your VRAM or smaller, then read the fit label or the estimate. Rough GB-per-billion rule: [memory](../03-models-and-providers/local-runtimes-in-depth.md#memory).
 
 ### Small models that list tool calls
 
