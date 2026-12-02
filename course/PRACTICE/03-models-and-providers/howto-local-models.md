@@ -94,5 +94,6 @@ On the first reply, a local model can stay silent for minutes. Hermes sends a la
 - Hermes providers (Ollama, LM Studio, 64K context): https://hermes-agent.nousresearch.com/docs/integrations/providers
 - LM Studio and Hermes: https://lmstudio.ai/docs/integrations/hermes
 - Catalog file: https://github.com/NousResearch/hermes-agent/blob/main/hermes_cli/local_runtime/catalog.json
+- System Design Academy — Ollama vs LM Studio vs llama.cpp vs vLLM (plain-language local stack): https://www.systemdesign.academy/local-llm (*external guide*, checked 2 Dec 2026)
 - Free cloud comparison: [free cloud models for class](free-cloud-models-for-class.md)
 - Hardware background: [local gpu hardware for llms](../../../research/software&DataManagement/local-gpu-hardware-for-llms.md)

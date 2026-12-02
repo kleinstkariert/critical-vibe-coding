@@ -196,6 +196,7 @@ Appended 2026-10-18 after a URL check. The page loaded and the description match
 | Providers — custom & self-hosted endpoints | https://hermes-agent.nousresearch.com/docs/integrations/providers |
 | Guide: Run Hermes with Ollama | https://hermes-agent.nousresearch.com/docs/guides/local-ollama-setup |
 | FAQ — offline / local models | https://hermes-agent.nousresearch.com/docs/reference/faq |
+| System Design Academy — *Run an LLM Locally* (Ollama / LM Studio / llama.cpp / vLLM) | https://www.systemdesign.academy/local-llm |
 
 ## Course notes in this repo
 

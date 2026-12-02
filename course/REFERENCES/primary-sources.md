@@ -47,6 +47,7 @@ Course research note: [ai brains critical thinking](../../research/ai-brains-cri
 | Digital Loop - *Karpathy Agents Agency… LLM Operating System… MarTech* | https://digital-loop.com/en/blog/karpathy-agents-agency-autonomous-ai-systems-the-llm-operating-system-and-the-realignment-of-the-martech-stack | Secondary read of LLM-as-OS / AGENTS.md / wiki compiler (*unverified lead*) |
 | arXiv HTML - Steinder & Franke, *Towards an Agent Operating System* (2607.25076v1) | https://arxiv.org/html/2607.25076v1 | Agent-OS abstractions from classical/cloud OS; pairs with harness debate |
 | YouTube - *Is 16GB All You Need for Serious Local LLM?* | https://www.youtube.com/watch?v=i9mRnbdDYxk | Session 03 / local hardware |
+| System Design Academy - *Run an LLM Locally* (Ollama / LM Studio / llama.cpp / vLLM) | https://www.systemdesign.academy/local-llm | Plain-language local stack comparison; pairs with [howto local models](../PRACTICE/03-models-and-providers/howto-local-models.md) (*unverified lead*) |
 
 ## Bubble, economy, ecology, labour, regulation
 
