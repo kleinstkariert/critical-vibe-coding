@@ -884,3 +884,38 @@ Review commands that:
 - expose ports;
 - modify permissions;
 - schedule unattended jobs.
+---
+
+## Related paper: agent-native filesystems (YoloFS)
+
+For filesystem misuse by coding agents, staged mutations, undo, and access gates:
+
+- Local PDF: [yolofs-sosp26.pdf](../externalReferences/yolofs-sosp26/yolofs-sosp26.pdf)
+- Source URL: https://research.cs.wisc.edu/wind/Publications/yolofs-sosp26.pdf
+- Short course note: [yolofs-sosp26 README](../externalReferences/yolofs-sosp26/README.md)
+
+Zhong et al., *Don't Let AI Agents YOLO Your Files* (SOSP 2026 naming). Checked 2 Dec 2026.
+
+---
+
+## Sources for the claims above
+
+This list supports major claims already in the note. It does not rewrite those sections. Labels: *vendor documentation* | *research paper* | *course note* | *not verified*.
+
+| Claim or structure in this note | Sources |
+|---|---|
+| Separate agent permissions, workspaces, and credentials; human review before shared notes change | Zhong et al., YoloFS (filesystem information and control gaps): https://research.cs.wisc.edu/wind/Publications/yolofs-sosp26.pdf · local [PDF](../externalReferences/yolofs-sosp26/yolofs-sosp26.pdf). Steinder & Franke, *Towards an Agent Operating System*: https://arxiv.org/html/2607.25076v1 |
+| Karpathy-style Markdown wiki / SCHEMA, index, log, shared vs private folders | Karpathy, `llm-wiki.md` gist: https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f. Course research: [karpathy-llm-wiki-and-openclaw](karpathy-llm-wiki-and-openclaw.md) |
+| Hermes as control layer with profiles, tools, MCP, Desktop vs backend | Hermes docs home: https://hermes-agent.nousresearch.com/docs/ · Providers / backends: https://hermes-agent.nousresearch.com/docs/integrations/providers · Local models: https://hermes-agent.nousresearch.com/docs/user-guide/local-models |
+| Local Hermes backend has no isolation boundary; relies on host permissions / approval | Hermes security / Docker sandbox docs (course summary): [howto-hermes-docker-sandbox](../../course/PRACTICE/05-security-and-privacy/howto-hermes-docker-sandbox.md) · [safe install rules](../../course/PRACTICE/05-security-and-privacy/howto-hermes-safe-install-rules.md). Exact “no isolation” wording on the live Hermes page: re-check before cite (*not verified* on 2 Dec 2026 beyond course notes that quote it) |
+| Docker as a restricted agent backend (capabilities, no-new-privileges, limits) | Hermes Docker guide (via course howto above). Docker Engine security: https://docs.docker.com/engine/security/ (*vendor documentation*; “not perfect isolation” is a general security claim) |
+| VM / SSH for coding and research agents | Hermes providers / SSH backend (same providers page). OpenSSH overview: https://www.openssh.com/ (*vendor documentation*). Specific Hermes SSH profile UI labels: *not verified* |
+| NAT for beginner VMs (outbound web, no inbound by default) | General NAT behaviour; VM product docs vary. Exact “websites cannot initiate into the VM” wording depends on hypervisor settings (*not verified* for every product) |
+| Matrix / Discord as Hermes messaging front-ends with allowlists | Hermes Discord: https://hermes-agent.nousresearch.com/docs/user-guide/messaging/discord · Messaging overview: https://hermes-agent.nousresearch.com/docs/user-guide/messaging/ |
+| Email agent: draft-only, approval before send, treat mail as untrusted | Hermes email skill path on this machine (example): `C:\Users\sebas\AppData\Local\hermes\skills\email\email-inbox-triage\SKILL.md` (*local install*). Prompt-injection via email is a general agent risk; class framing also in [safe install rules](../../course/PRACTICE/05-security-and-privacy/howto-hermes-safe-install-rules.md) |
+| Project `AGENTS.md` as agent rules file | Course template: [agents-md-template](../../course/PRACTICE/01-harness-and-agents/agents-md-template.md). Broader `AGENTS.md` convention used by several coding agents (*community practice*; single canonical standard not verified here) |
+| Obsidian as human-facing vault over Markdown | Obsidian download / docs: https://obsidian.md/ · Hermes Obsidian skill: https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/note-taking/note-taking-obsidian (path may move; *not verified* against live slug on 2 Dec 2026) |
+| LLM Wiki skill / wiki folder pattern | Hermes LLM Wiki skill docs: https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/research/research-llm-wiki · Local skill: `C:\Users\sebas\AppData\Local\hermes\skills\research\llm-wiki\SKILL.md` |
+| Exchange folders instead of mounting the whole vault into every VM | Same isolation theme as YoloFS and Docker/VM rows above. Specific `~/CVC/exchange/` layout is *course author's suggestion* (this note), not an external standard |
+
+Footnote markers such as `[1][9][10]` already appear in the body above. This table is the source list for those ideas. Mapping of each marker number to one URL was not completed (*not verified*).
