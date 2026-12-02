@@ -29,6 +29,8 @@ This page supports economic, structural and political agency when you run models
 
 Treat “local” as private only when you stay on a local engine and do not open the API to the network. Cloud product modes and LAN bind are separate choices.
 
+Local-first software: a design approach that aims to keep user data under user control. https://www.inkandswitch.com/essay/local-first/
+
 ## Context defaults
 
 Ollama sets a default context length from detected GPU memory (*vendor documentation*, https://docs.ollama.com/context-length, checked 2 Dec 2026):

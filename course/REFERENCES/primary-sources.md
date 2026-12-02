@@ -48,6 +48,7 @@ Course research note: [ai brains critical thinking](../../research/ai-brains-cri
 | arXiv HTML - Steinder & Franke, *Towards an Agent Operating System* (2607.25076v1) | https://arxiv.org/html/2607.25076v1 | Agent-OS abstractions from classical/cloud OS; pairs with harness debate |
 | YouTube - *Is 16GB All You Need for Serious Local LLM?* | https://www.youtube.com/watch?v=i9mRnbdDYxk | Session 03 / local hardware |
 | System Design Academy - *Run an LLM Locally* (Ollama / LM Studio / llama.cpp / vLLM) | https://www.systemdesign.academy/local-llm | Plain-language local stack comparison; pairs with [howto local models](../PRACTICE/03-models-and-providers/howto-local-models.md) (*unverified lead*) |
+| Ink & Switch - *Local-first software* | https://www.inkandswitch.com/essay/local-first/ | Design approach that aims to keep user data under user control; pairs with [local runtimes in depth](../PRACTICE/03-models-and-providers/local-runtimes-in-depth.md#privacy) (*unverified lead*) |
 
 ## Bubble, economy, ecology, labour, regulation
 
