@@ -9,7 +9,7 @@
 
 ### create me a project
 
-![[language preference.png]]
+![language preference.png](assets/language%20preference.png)
 
 (Twist, Harman, et al., 2026)
 
@@ -26,7 +26,7 @@
 
 ### llm provider favoritism
 
-![[gemini rewriting.png]]
+![gemini rewriting.png](assets/gemini%20rewriting.png)
 
 (Zhang et al., 2025)
 
@@ -34,7 +34,7 @@
 
 ### llm provider favoritism
 
-![[destribution of modifcation.png]]
+![destribution of modifcation.png](assets/destribution%20of%20modifcation.png)
 
 (Zhang et al., 2025)
 
@@ -86,7 +86,7 @@
 
 There is growing evidence of the erosion of critical thinking, decision-making and analytical reasoning as a result of overreliance on artificial intelligence (AI).
 
-![[distribution of perceived effort.png]]
+![distribution of perceived effort.png](assets/distribution%20of%20perceived%20effort.png)
 
 ---
 
@@ -96,13 +96,13 @@ When everything becomes a materialization of the average, does the data that AI 
 
 ---
 
-![[do generative ai models output harm.png]]
+![do generative ai models output harm.png](assets/do%20generative%20ai%20models%20output%20harm.png)
 
 ---
 
 ### Theory: from spectacle to simulacrum
 
-![[Pasted image 20261119120108.png]]
+![Pasted image 20261119120108.png](assets/Pasted%20image%2020261119120108.png)
  
 ---
 
