@@ -91,6 +91,7 @@ Hito Steyerl
 ![Exhibition poster: Hito Steyerl, A Sea of Data, MMCA Seoul.|235](Input-1-Counter-strategies/images/06-sea-of-data.png)
 
 [MMCA press text, PDF](https://www.mmca.go.kr/upload/board/212/2022/04/2022042811543730914713.pdf)
+https://www.estherschipper.com/artists/102-hito-steyerl/works/34853/
 
 ---
 
@@ -105,18 +106,6 @@ Machine vision and training data
 [Behold These Glorious Times!](https://paglen.studio/2020/04/09/behold-these-glorious-times/)
 
 [paglen.studio datasets tag](https://paglen.studio/tag/datasets/)
-
----
-
-# ImageNet Roulette
-
-Kate Crawford and Trevor Paglen
-
-![Kate Crawford and Trevor Paglen with ImageNet Roulette.|400](Input-1-Counter-strategies/images/06-imagenet-roulette.jpg)
-
-[ImageNet Roulette](https://paglen.studio/2020/04/29/imagenet-roulette/)
-
-[Fondazione Prada: Training Humans](https://www.fondazioneprada.org/project/training-humans/?lang=en)
 
 ---
 
@@ -144,6 +133,20 @@ Simon Weckert
 
 ---
 
+#  Digital Camouflage
+
+![[Pasted image 20261203091112.png|463]]
+
+https://www.simonweckert.com/digitalcamouflage.html
+
+---
+#  Machine Unlearning for Artists
+
+![[Pasted image 20261203091135.png|464]]
+
+https://www.simonweckert.com/machineunlearning.html
+
+---
 # Artistic use of models and training data
 
 Holly+
@@ -154,7 +157,6 @@ a voice model that others can use under project-defined terms.
 [Holly+](https://holly.plus/)
 
 ---
-
 # Bla Blavatar vs Jaap Blonk
 
 Voice data, recorded in a live performance.
@@ -234,10 +236,12 @@ Build /  Repair / Understand / Maintain
 
 ![Open-frame computer with many graphics cards, in a concrete room.|508](Input-1-Counter-strategies/images/11-machine.jpg)
 
-Videos:
 
 - https://www.youtube.com/watch?v=N5xhOqlvRh4
 - https://www.youtube.com/watch?v=vDmjw-c_R2k
+  https://judelabs.substack.com/p/why-every-prepper-should-consider
+  https://www.appbrain.com/app/prepper-offline-ai/com.offlineiasolutions.survivalassitant
+  
 
 ---
 
