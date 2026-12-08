@@ -489,6 +489,20 @@ Research VM ──> Main computer
 
 ---
 
-# Structure note
+# Tailscale
 
-[research/software&DataManagement/Structure Example for a shared knowledge base with several specialised agents.md](<../../../../research/software&DataManagement/Structure Example for a shared knowledge base with several specialised agents.md>)
+Tailscale is the private network. It is a virtual network over the public internet.
+
+[Tailscale](https://tailscale.com/)
+
+---
+
+# Hermes remote and RustDesk
+
+Hermes remote drives the agent. It does not draw the vvvv or Gamma window.
+
+RustDesk shows that window, only over the Tailscale address, with rendezvous and relay off.
+
+[RustDesk](https://rustdesk.com/)
+
+[research/software&DataManagement/Structure Example for a shared knowledge base with several specialised agents.md](../../../../research/software%26DataManagement/Structure%20Example%20for%20a%20shared%20knowledge%20base%20with%20several%20specialised%20agents.md)

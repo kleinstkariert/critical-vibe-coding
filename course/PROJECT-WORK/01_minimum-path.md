@@ -56,9 +56,9 @@ You also give one input presentation with your group.
 The topics and the sessions are in the [course rhythm](../SESSIONS/overview/course-rhythm.md).
 One group presents in sessions 2, 3, 5, 6, and 7.
 
-The presentations in sessions 4 and 8 use the system above.
-Session 4 shows the work as it stands.
+The presentation in session 8 uses the system above.
 Session 8 presents the architecture, one use, and the critical reflection.
+Session 4 was counter-strategies and structures, not this presentation. [04 counter-strategies](../SESSIONS/04-counter-strategies.md)
 
 ## How to read the other pages
 

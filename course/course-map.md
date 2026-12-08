@@ -2,7 +2,7 @@
 title: Course map
 status: current
 canonical: true
-last_verified: 2026-12-02
+last_verified: 2026-12-08
 ---
 
 # Course map
@@ -26,7 +26,7 @@ Regenerate it with `python course/scripts/generate-course-map.py --verified-on Y
 | [Session 01. Welcome and landscape](SESSIONS/01-welcome-and-landscape.md) | current | true |
 | [Session 02. Agent harness, wiki architecture, model landscape, Hermes install](SESSIONS/02-agent-harness-and-wiki-architecture.md) | current | true |
 | [Session 03. Practical install](SESSIONS/03-practical-install.md) | current | true |
-| [Session 04. Project presentations and semester plans (midpoint)](SESSIONS/04-project-presentations-and-plans.md) | current | true |
+| [Session 04. Counter-strategies](SESSIONS/04-counter-strategies.md) | current | true |
 | [Session 05. Vault practice, phone sync, Discord bridge, MCP](SESSIONS/05-knowledge-base-phone-discord.md) | current | true |
 | [Session 06. Agent as interface, as material, as canvas](SESSIONS/06-agent-as-interface.md) | current | true |
 | [Session 07. Coding with agents across creative stacks (proposal)](SESSIONS/07-coding-and-creative-stacks.md) | proposal | true |
@@ -38,6 +38,8 @@ Regenerate it with `python course/scripts/generate-course-map.py --verified-on Y
 | [Session 02 slideshow (Obsidian Slides)](SESSIONS/lectures/02-agent-harness-slideshow/README.md) | current | true |
 | [Session 03. Practical install](SESSIONS/lectures/03-practical-install-slideshow/03-practical-install.md) | current | true |
 | [Session 03 slideshow (Obsidian Slides)](SESSIONS/lectures/03-practical-install-slideshow/README.md) | current | true |
+| [Session 04. Input 1. Counter-strategies](SESSIONS/lectures/04-counter-strategies/Input-1-Counter-strategies.md) | current | true |
+| [Session 04. Input 2. A small agent system](SESSIONS/lectures/04-counter-strategies/Input-2-Agent-system.md) | current | true |
 | [Presentation and writing style (Schaufler / Quadrature)](SESSIONS/lectures/presentation-style.md) | current | false |
 | [Critical Vibe Coding — seminar brief](SESSIONS/overview/00-brief.md) | current | true |
 | [Critical Vibe Coding. Course outline](SESSIONS/overview/course-outline.md) | current | true |

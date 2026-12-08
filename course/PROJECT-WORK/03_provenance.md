@@ -12,7 +12,7 @@ Provenance is the record of where a result came from. [Minimum path](01_minimum-
 
 Write one short `provenance.md` per project, in your own words. Keep it in your knowledge store. Use the [template](../templates/provenance-note-and-log.md). It asks seven questions: the task, the model with version and date, the tools and MCP servers, who decided what, where it ran, who was paid and for what, and the outcome.
 
-The source of the questions is the provenance note in the course lecture and in [media art workflows](../PRACTICE/07-creative-stacks/media-art-workflows.md). Session 04 asks for a draft. Session 08 asks for the final note.
+The source of the questions is the provenance note in the course lecture and in [media art workflows](../PRACTICE/07-creative-stacks/media-art-workflows.md). Session 08 asks for the final note. Session 04 does not.
 
 ## 2. Process log
 

@@ -114,7 +114,7 @@ Howto: [howto local llm hardware](../PRACTICE/04-local-and-cloud/howto-local-llm
 - Optional at home: a local model ([howto local models](../PRACTICE/03-models-and-providers/howto-local-models.md))
 - Finish the software setup at home if class time ran out (flipped: deep DIY reading at home): [install windows](../PRACTICE/01-harness-and-agents/install-windows.md) · [install linux](../PRACTICE/01-harness-and-agents/install-linux.md) · [install mac](../PRACTICE/01-harness-and-agents/install-mac.md)
 - Optional: skim one multi-GPU tutorial linked in the research note
-- Prepare a short project idea for Session 04 (project presentations and semester plans)
+- Session 04 is counter-strategies and structures, not a project presentation: [04 counter-strategies](04-counter-strategies.md)
 
 ## Materials
 

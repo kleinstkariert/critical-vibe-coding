@@ -64,7 +64,7 @@ Every class: **listen-only check-in**: (1) How was your morning? (2) What did yo
 
 In Sessions 02, 03, 05, 06 and 07: one student **group** (about 15 min) brings a **humanities / political-economy** question (flattening, power, danger, ecology, privacy). Technical teaching is the **teacher** block after that. Full map: [course rhythm](course-rhythm.md).
 
-Sessions 02, 03, 05, 06, 07: **≥45 minutes** technical practice after the break (Session 01 and the presentation sessions 04 and 08 exempt).
+Sessions 02, 03, 05, 06, 07: **≥45 minutes** technical practice after the break (Session 01, Session 04, and Session 08 exempt). Session 04 is counter-strategies and structures, not a presentation session. Session 08 is the final presentations.
 
 ## Session map (8 meetings)
 
@@ -75,7 +75,7 @@ Decision of 9 Nov 2026: eight sessions. Plans the eight sessions replace are rem
 | 1 | Welcome outdoors + political-economic lecture + setup proposal | (topics chosen) | [01 welcome and landscape](../01-welcome-and-landscape.md) |
 | 2 | **Agent harness** → LLM Wiki / Obsidian structure → model landscape; **install Hermes** | Flattening | [02 agent harness and wiki architecture](../02-agent-harness-and-wiki-architecture.md) |
 | 3 | **Practical install**: optional join-in light Hermes Desktop install (no Docker); hardware paths, locally runnable models and prompting as reading | Closed versus open weights as power | [03 practical install](../03-practical-install.md) · [local gpu hardware for llms](../../../research/software&DataManagement/local-gpu-hardware-for-llms.md) |
-| 4 | **Midpoint:** project presentations; students' semester plans | none | [04 project presentations and plans](../04-project-presentations-and-plans.md) |
+| 4 | Counter-strategies, then structures (folders, sandbox, VM, systems) | none | [04 counter-strategies](../04-counter-strategies.md) · [Input 1](../lectures/04-counter-strategies/Input-1-Counter-strategies.md) · [Input 2](../lectures/04-counter-strategies/Input-2-Agent-system.md) |
 | 5 | Vault practice; phone sync; Discord bridge; **MCP** | How dangerous is AI really? (Hugging Face incident) | [05 knowledge base phone discord](../05-knowledge-base-phone-discord.md) |
 | 6 | Agent as interface, as material, as canvas | The ecology of AI | [06 agent as interface](../06-agent-as-interface.md) |
 | 7 | *To be decided.* Proposal: coding with agents across creative stacks | Privacy: what happens with the data? | [07 coding and creative stacks](../07-coding-and-creative-stacks.md) |
@@ -87,7 +87,7 @@ Decision of 9 Nov 2026: eight sessions. Plans the eight sessions replace are rem
 
 | Milestone | When | Deliverable |
 |---|---|---|
-| **Midpoint** | Session 4 | Project presentation and semester plan + the setup as it stands |
+| **Session 4** | Held | Counter-strategies check-in, then the two decks. Not a project presentation. [04 counter-strategies](../04-counter-strategies.md) · [Input 1](../lectures/04-counter-strategies/Input-1-Counter-strategies.md) · [Input 2](../lectures/04-counter-strategies/Input-2-Agent-system.md) |
 | **Final** | Session 8 (*proposal*) | (1) agent architecture (2) one artistic/research use (3) short critical reflection. Not a polished exhibition by default |
 
 ## Peer courses (web research, 2026-10-18)
@@ -149,8 +149,8 @@ The course had 13 sessions before 9 Nov 2026. This table shows where each old se
 | 06 MCP and tools | removed, see [[../../PRACTICE/06-mcp-and-tools/what-is-mcp#cad-and-3d-servers-table-from-retired-session-06|what is mcp]] | MCP basics moved to **05**. The CAD/3D MCP table moved to what is mcp and is linked from 05 and 07 |
 | 07 Agent as interface | `../06-agent-as-interface.md` | **06**, renamed; adds "as material, as canvas" |
 | 08 Agents across creative stacks | `../07-coding-and-creative-stacks.md` | **07**, renamed; coding added (proposal, to be decided) |
-| 09 Midpoint demo and proposal | `../04-project-presentations-and-plans.md` | **04**, renamed |
-| 10 Authorship, labour, platforms | removed, see [[../../THEORY/02-labour-authorship/labour#retired-session-10-prompts-readings-and-practical|labour]] | Labour taught in Session 01 Block 6; privacy and data as the student input in **07**; provenance note in **04** |
+| 09 Midpoint demo and proposal | `../04-counter-strategies.md` | **04** is counter-strategies and structures, not that demo |
+| 10 Authorship, labour, platforms | removed, see [[../../THEORY/02-labour-authorship/labour#retired-session-10-prompts-readings-and-practical|labour]] | Labour taught in Session 01 Block 6; privacy and data as the student input in **07**; provenance stays in the project pages, not in **04** |
 | 11 Ecology, when not | removed, see [[../../THEORY/03-ecology-infrastructure/ecology#retired-session-11-prompts-readings-and-practical|ecology]] | Ecology taught in Session 01 Block 5; student input "ecology of AI" in **06**; refusal and kill switch as optional practice in **06** |
-| 12 Studio and peer critique | removed | Studio time is in **07**. Peer critique is in **04** and **08** |
+| 12 Studio and peer critique | removed | Studio time is in **07**. Peer critique is in **08**. **04** is not a critique session |
 | 13 Final presentations | `../08-final-presentations.md` | **08**, renamed (proposal) |

@@ -14,7 +14,7 @@ Each session starts with a listen-only check-in. See [SEMINAR](../SEMINAR.md).
 | 1 | [Welcome and landscape](01-welcome-and-landscape.md) |
 | 2 | [Agent harness, wiki architecture, model landscape, Hermes install](02-agent-harness-and-wiki-architecture.md) |
 | 3 | [Practical install: optional light Hermes Desktop install, hardware and prompting as reading](03-practical-install.md) |
-| 4 | [Project presentations and semester plans (midpoint)](04-project-presentations-and-plans.md) |
+| 4 | [Counter-strategies, then structures (folders, sandbox, VM, systems)](04-counter-strategies.md) |
 | 5 | [Vault practice, phone sync, Discord bridge, MCP](05-knowledge-base-phone-discord.md) |
 | 6 | [Agent as interface, as material, as canvas](06-agent-as-interface.md) |
 | 7 | [Coding with agents across creative stacks (proposal)](07-coding-and-creative-stacks.md) |
@@ -29,5 +29,5 @@ Each session starts with a listen-only check-in. See [SEMINAR](../SEMINAR.md).
 
 ## Lecture material
 
-Lecture notes, slideshows and the style guide for slides: [lectures](lectures/01-welcome-landscape-lecture.md).
+Lecture notes, slideshows and the style guide for slides: [lectures](lectures/01-welcome-landscape-lecture.md). Session 04 decks: [Input 1](lectures/04-counter-strategies/Input-1-Counter-strategies.md) · [Input 2](lectures/04-counter-strategies/Input-2-Agent-system.md).
 Deep dives for the lectures are in [theory](../THEORY/README.md).

@@ -15,21 +15,19 @@ The required work is in [minimum path](01_minimum-path.md). This page only says 
 | Stage | Session | What you bring | Notes you keep |
 |---|---|---|---|
 | Manifesto | [01 welcome and landscape](../SESSIONS/01-welcome-and-landscape.md), then every session until the end | A short text, developed through the course. You hand it in at the end | [Manifesto template](../templates/manifesto.md) |
-| Proposal (semester plan) | [04 project presentations and plans](../SESSIONS/04-project-presentations-and-plans.md) | The project, and how the agent setup enters it | [Project proposal template](../templates/project-proposal.md), draft [provenance](03_provenance.md) |
-| Midpoint | [04 project presentations and plans](../SESSIONS/04-project-presentations-and-plans.md) | The system as it stands, even if rough | [Midpoint check template](../templates/midpoint-check.md), [verification](04_verification.md) plan, lint entry if you have one |
+| Proposal (semester plan) | Not Session 04. [Session 04](../SESSIONS/04-counter-strategies.md) was counter-strategies and structures. | The project, and how the agent setup enters it | [Project proposal template](../templates/project-proposal.md), draft [provenance](03_provenance.md) |
+| Midpoint | Not Session 04. | The system as it stands, even if rough | [Midpoint check template](../templates/midpoint-check.md), [verification](04_verification.md) plan, lint entry if you have one |
 | Interface score | [06 agent as interface](../SESSIONS/06-agent-as-interface.md) | One page: roles, tools, memory, taboos, kill switch | [Interface score](05_interface-score.md) and [template](../templates/interface-score.md) |
 | Final | [08 final presentations](../SESSIONS/08-final-presentations.md) | Architecture, one use, critical reflection | [Final presentation template](../templates/final-presentation.md), [provenance](03_provenance.md), [reflection](06_reflection.md) |
 
 ## Proposal
 
-Write one page for Session 04 with the [project proposal template](../templates/project-proposal.md). Cover these points.
+Write one page with the [project proposal template](../templates/project-proposal.md). This page is not Session 04. Cover these points.
 
 1. **Project.** What you make, and why it matters to your practice. At best this work is part of your own art project.
 2. **Where the agent enters.** How *agent as interface* appears in the project. "AI will generate my visuals" is not enough.
 3. **The system.** Name the seven parts from [minimum path](01_minimum-path.md): knowledge store, access boundary, model endpoint, tool set, verification method, provenance, critical reflection. A small choice is enough for each.
 4. **No AI.** If you do not want to use AI, present your research or your investigative plan instead. That is a valid position.
-
-Session 04 time per person is about 5 to 8 minutes with feedback.
 
 ## Midpoint
 

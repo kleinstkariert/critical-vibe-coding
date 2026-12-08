@@ -24,6 +24,8 @@ Two prompts:
 1. How was your morning?
 2. What did you do with AI since we last met, and how was that experience?
 
+Session 04 replaces these two prompts. The question is: name your counter strategies to cope with AI. Then the class follows the two decks. [04 counter-strategies](SESSIONS/04-counter-strategies.md) · [Input 1](SESSIONS/lectures/04-counter-strategies/Input-1-Counter-strategies.md) · [Input 2](SESSIONS/lectures/04-counter-strategies/Input-2-Agent-system.md)
+
 Each person has 30 to 60 seconds. A visible timer helps. Themes can go on the board after the round.
 
 ## Screen-free discussion

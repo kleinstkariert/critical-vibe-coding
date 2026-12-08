@@ -1,10 +1,10 @@
 # Speaker notes: Input 1. Counter-strategies
 
-Speech before the slides
+**Speech before the slides**
 
-Share one uplifting or activating thing about AI, or a way you deal with it all.
+Name your counter strategies to cope with AI.
 
-Say this before you open the slides. Do not put it on a slide.
+This is the check-in. It replaces the usual check-in. It is not an extra question. Say this before you open the slides. Do not put it on a slide.
 
 ---
 

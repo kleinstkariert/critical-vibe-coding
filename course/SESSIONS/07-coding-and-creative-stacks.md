@@ -117,7 +117,7 @@ One task in a stack the student uses, ideally a piece of the final project. Log 
 
 | MCP + CAD/3D (archived session) | [06 mcp and tools](../PRACTICE/06-mcp-and-tools/what-is-mcp.md#cad-and-3d-servers-table-from-retired-session-06) |
 
-| Studio time and peer critique | [04 project presentations and plans](04-project-presentations-and-plans.md) and [08 final presentations](08-final-presentations.md) |
+| Studio time and peer critique | [08 final presentations](08-final-presentations.md). Session 04 is [counter-strategies](04-counter-strategies.md), not a critique session. |
 
 | Jobs / tide research | [ai jobs rising tide productivity](../../research/ai-jobs-rising-tide-productivity.md) |
 

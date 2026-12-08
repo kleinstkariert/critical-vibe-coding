@@ -6,7 +6,7 @@ canonical: true
 
 # Template: project proposal
 
-*Instructions. One page for Session 04. Present it in about 5 to 8 minutes, with feedback. A small choice is enough for each part of the system. If you do not want to use AI, present your research or your investigative plan instead. Delete these lines when you are done.*
+*Instructions. One page. A small choice is enough for each part of the system. If you do not want to use AI, present your research or your investigative plan instead. This form is not Session 04. Delete these lines when you are done.*
 
 Guide: [project path](../PROJECT-WORK/02_project-path.md#proposal)
 

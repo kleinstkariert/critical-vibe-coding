@@ -32,7 +32,7 @@ Details: [SEMINAR](SEMINAR.md) and [course rhythm](SESSIONS/overview/course-rhyt
 | 1 | [Welcome and political-economic landscape](SESSIONS/01-welcome-and-landscape.md) | Groups choose topics |
 | 2 | [Agent harness, LLM Wiki structure, model landscape](SESSIONS/02-agent-harness-and-wiki-architecture.md) | Flattening |
 | 3 | [Practical install, open models, prompting](SESSIONS/03-practical-install.md) | Closed versus open weights as power |
-| 4 | [Midpoint: project presentations and semester plans](SESSIONS/04-project-presentations-and-plans.md) | None |
+| 4 | [Counter-strategies, then structures](SESSIONS/04-counter-strategies.md) | None |
 | 5 | [Vault practice, phone sync, Discord bridge, MCP](SESSIONS/05-knowledge-base-phone-discord.md) | How dangerous is AI really? |
 | 6 | [Agent as interface, as material, as canvas](SESSIONS/06-agent-as-interface.md) | The ecology of AI |
 | 7 | [Coding with agents across creative stacks (proposal)](SESSIONS/07-coding-and-creative-stacks.md) | Privacy: what happens with the data? |
@@ -53,7 +53,7 @@ Full list: [SESSIONS](SESSIONS/README.md). Milestones: [timeline](SESSIONS/overv
 
 | Milestone | When | What |
 |---|---|---|
-| Midpoint | Session 4 | Project presentation, semester plan, and the system as it stands |
+| Session 4 | Held | Counter-strategies check-in, then the two decks. Not a project presentation. [04 counter-strategies](SESSIONS/04-counter-strategies.md) · [Input 1](SESSIONS/lectures/04-counter-strategies/Input-1-Counter-strategies.md) · [Input 2](SESSIONS/lectures/04-counter-strategies/Input-2-Agent-system.md) |
 | Final | Session 8 (proposal) | The architecture of your system, one artistic or research use, and a short critical reflection. Not a polished exhibition by default |
 
 The pages that explain each required document are in [PROJECT-WORK](PROJECT-WORK/README.md). Blank forms to copy are in [templates](templates/README.md).

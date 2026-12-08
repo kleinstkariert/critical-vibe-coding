@@ -31,6 +31,7 @@ The check-in and the student input presentations are required. The personal mani
 - **30 to 60 seconds per person** → about 20 students ≈ **10:00 to 10:20**
 - Visible timer; teacher models brevity
 - Themes on the board *after* the round if needed
+- Session 04 replaces both prompts. The question is: name your counter strategies to cope with AI. See [Session 04](#session-04-exception).
 
 ---
 
@@ -60,7 +61,7 @@ Topics are fixed (9 Nov 2026) and chosen by the groups at the end of Session 01.
 |---|---|---|---|
 | **02** | **Flattening.** AI kills the underground and it kills diversity? A statistical model reproduces the most shown, not reality, and makes it the norm. With AI and patriarchy, feminism and AI. | [flattening and the norm](../../THEORY/04-bias-flattening/flattening-and-the-norm.md) | Harness; LLM Wiki structure; model landscape; **Hermes install** with a free-to-use hosted endpoint |
 | **03** | **Closed versus open weights as power.** Who holds the power when weights are secret, and who when they are public? | [Prompting Guide for Critical Vibe Coding](../../PRACTICE/03-models-and-providers/prompting-guide-for-critical-vibe-coding.md) · [local gpu hardware for llms](../../../research/software&DataManagement/local-gpu-hardware-for-llms.md) | Practical install: a light Hermes Desktop install as an optional join-in, no Docker. Hardware paths and prompting are reading |
-| 04 | *No input:* project presentations and semester plans | | Presentations |
+| 04 | *No student-group input.* The class was a different check-in, then two teacher decks. | | Counter-strategies, then structures (folders, sandbox, VM, systems). [04 counter-strategies](../04-counter-strategies.md) |
 | **05** | **How dangerous is AI really?** Case: the Hugging Face incident (July 2026) | [05 knowledge base phone discord](../05-knowledge-base-phone-discord.md) (links to both incident reports) · [visions fears regulation](../../THEORY/06-danger-and-risk/visions-fears-regulation.md) | Vault practice; phone sync; Discord bridge; MCP |
 | **06** | **The ecology of AI.** | [ecology](../../THEORY/03-ecology-infrastructure/ecology.md) · [data centers energy ecology economy](../../../research/data-centers-energy-ecology-economy.md) | Agent as interface, as material, as canvas |
 | **07** | **Privacy: what happens with the data?** | [eu ai act and datenschutz](../../THEORY/05-privacy-regulation/eu-ai-act-and-datenschutz.md#decision-questions) · [default setup](../../PRACTICE/01-harness-and-agents/default-setup.md) §3 | Coding with agents across creative stacks (*proposal*) |
@@ -93,9 +94,13 @@ Buffer is intentional: do not pack the break. Cut teacher framing before cutting
 
 No student input; no ≥45 min install lab. Rough clock in [01 welcome and landscape](../01-welcome-and-landscape.md): check-in/opener → lecture with Q&A after each block → homework and choice of input topics. Break when the room needs it (about 10:50).
 
-### Sessions 04 and 08 (exception)
+### Session 04 (exception)
 
-No student input. The check-in still runs (shorter). The rest is presentations: semester plans in 04, finals in 08.
+No student-group input. The check-in is not the usual two questions. The question is: name your counter strategies to cope with AI. Then Input 1, the counter-strategies deck, and Input 2, structures (folders, sandbox, VM, systems). This is not a presentation session. [04 counter-strategies](../04-counter-strategies.md)
+
+### Session 08 (exception)
+
+No student input. The check-in still runs. The rest is the final presentations.
 
 ---
 
@@ -109,7 +114,7 @@ Eight sessions are tight. Session 02 (harness + wiki + landscape + install) and 
 
 | Weight | Theme | Where |
 |---|---|---|
-| High | Working personal agent + wiki | 02, 03, 05 (**practice**), 04 and 08 (presentations) |
+| High | Working personal agent + wiki | 02, 03, 05 (**practice**), 08 (final presentation). Session 04 is counter-strategies and structures. |
 | High | Check-in + humanities inputs | every week + groups |
 | High | Economy, ecology, labour | Session 01 lecture + inputs 03, 06, 07 |
 | Medium | Agent as interface, material, canvas | 06 |

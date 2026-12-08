@@ -919,3 +919,15 @@ This list supports major claims already in the note. It does not rewrite those s
 | Exchange folders instead of mounting the whole vault into every VM | Same isolation theme as YoloFS and Docker/VM rows above. Specific `~/CVC/exchange/` layout is *course author's suggestion* (this note), not an external standard |
 
 Footnote markers such as `[1][9][10]` already appear in the body above. This table is the source list for those ideas. Mapping of each marker number to one URL was not completed (*not verified*).
+
+## Remote access
+
+Tailscale is the private network. It is a virtual network over the public internet. [WireGuard](https://www.wireguard.com/) is the encrypted tunnel that carries the connection over the public internet. Tailscale creates that tunnel. Each machine gets a stable private address. The laptop can change place. No router port is opened.
+
+[Tailscale](https://tailscale.com/)
+
+Hermes remote drives the agent and does not draw the vvvv or Gamma window. RustDesk shows that window, only over the Tailscale address, with rendezvous and relay off.
+
+[RustDesk](https://rustdesk.com/)
+
+HTTP on the tailnet is acceptable only while the listener stays on Tailscale and has a password. A node on the tailnet can still read HTTP. Do not publish the port outside Tailscale.

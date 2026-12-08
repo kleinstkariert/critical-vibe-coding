@@ -312,6 +312,16 @@ Avoid mounting the entire home directory or Obsidian vault into every VM. Use sm
 
 ---
 
-**Structure note**
+**Tailscale**
+
+Tailscale is the private network. It is a virtual network over the public internet. [WireGuard](https://www.wireguard.com/) is the encrypted tunnel under it. Each machine gets a stable private address. The laptop can change place. No router port is opened. A second [WireGuard](https://www.wireguard.com/) mesh is not needed.
+
+---
+
+**Hermes remote and RustDesk**
+
+Hermes remote drives the agent and does not draw the vvvv or Gamma window. RustDesk shows that window, only over the Tailscale address, with rendezvous and relay off.
+
+HTTP on the tailnet is acceptable only while the listener stays on Tailscale and has a password. A node on the tailnet can still read HTTP. Do not publish the port outside Tailscale.
 
 The path on the slide is `research/software&DataManagement/Structure Example for a shared knowledge base with several specialised agents.md`.

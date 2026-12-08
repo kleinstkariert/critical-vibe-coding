@@ -83,7 +83,7 @@ https://www.youtube.com/watch?v=DVrdVuxBCjM -> minute 0:29
 
 Short Q&A after each block. High priority: **Blocks 3, 4, 5 and 6** (drivers and visions, economy, ecology, labour). Block 2 is medium. Deep dives per block are linked in the lecture notes.
 
-1. **Scope of the class:** two tracks; the agent as interface; eight sessions, midpoint in 4, final in 8.
+1. **Scope of the class:** two tracks; the agent as interface; eight sessions. Session 4 is counter-strategies and structures. Final in 8.
 2. **What LLMs and agents are** (medium): model, chat product, agent, context, harness, MCP (Model Context Protocol); the agent loop; how a model writes; local or cloud, with the flowchart.
 3. **Drivers, visions, fears, regulation** (high): [visions fears regulation](../THEORY/06-danger-and-risk/visions-fears-regulation.md). Law: [eu ai act and datenschutz](../THEORY/05-privacy-regulation/eu-ai-act-and-datenschutz.md).
 4. **Economy and the AI bubble** (high): capex, construction, revenue gap, debt, earlier build-outs; arguments for and against a burst; Tooze and the BIS labour-share scenario; the commons as an alternative. [bubble economy](../THEORY/01-political-economy/bubble-economy.md).

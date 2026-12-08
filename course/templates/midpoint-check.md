@@ -6,7 +6,7 @@ canonical: true
 
 # Template: midpoint check
 
-*Instructions. Show the system as it stands, even if it is rough. Use this page in Session 04 together with your [project proposal](project-proposal.md). Delete these lines when you are done.*
+*Instructions. Show the system as it stands, even if it is rough. Use this page together with your [project proposal](project-proposal.md). This form is not Session 04. Delete these lines when you are done.*
 
 Guide: [project path](../PROJECT-WORK/02_project-path.md#midpoint)
 
