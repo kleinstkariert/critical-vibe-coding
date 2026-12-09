@@ -20,15 +20,15 @@ The technical object is a student-designed agentic production system. Hermes is 
 
 ---
 
-## Planned assessment (*todo*: weights TBD)
+## Planned assessment
 
-| Assessment | What | % (*todo*) |
+| Assessment | What | % evaluation |
 |---|---|---|
-| Personal manifesto | How you want to use AI in your practice. No required product. Develop it through the course. Hand it in at the end. | TBD |
-| Midpoint | The system as it stands ([minimum path](../PROJECT-WORK/01_minimum-path.md)). Session 04 was not this presentation. | TBD |
-| Final presentation (Session 08) | Architecture walkthrough + one artistic/research use + short critical reflection | TBD |
-| Student input | One group input (Sessions 02, 03, 05, 06 or 07) | TBD |
-| Seminar participation | Check-ins, studio critique, peer feedback | TBD |
+| Personal manifesto | How you want to use AI in your practice. Develop it through the course. Hand it in at the end. I will not grade the content, only the existence. So you get full points just by handing it in. | 20 |
+| Midpoint | Short concept of what you plan to hand in. Elevator pitch style. ([minimum path](../PROJECT-WORK/01_minimum-path.md)). | 5 |
+| Final presentation (Session 08) | Architecture walkthrough + one artistic/research use + short critical reflection + spec - plan - execution | 15 |
+| Student input | One group input (Sessions 02, 03, 05, 06 or 07) | 5 |
+| Seminar participation | general attendance and activity, personal evaluation | 45 |
 
 ---
 

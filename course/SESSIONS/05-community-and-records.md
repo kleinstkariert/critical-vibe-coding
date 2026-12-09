@@ -59,7 +59,7 @@ The scheduled input stays: **how dangerous is AI really?** Case: the Hugging Fac
 
 ## Sebs input. Assessments and spec-plan-execution
 
-About 20 to 30 minutes. Course assessments are in the [course outline](../overview/course-outline.md#planned-assessment-todo-weights-tbd). Then present records, a spec, a plan, and execution.
+About 20 to 30 minutes. Course assessments are in the [course outline](../overview/course-outline.md#planned-assessment). Then present records, a spec, a plan, and execution.
 
 Deck: [Input 2](lectures/05-community-and-records/Input-2-Records-spec-plan.md) · Notes: [Input 2 speaker notes](lectures/05-community-and-records/Input-2-Records-spec-plan-speaker-notes.md) · Research: [records research](lectures/05-community-and-records/records-spec-plan-research/research.md) · Course research example: [spec-plan-execute-cvc](../../research/examples/spec-plan-execute-cvc/README.md)
 
@@ -82,7 +82,7 @@ By hand, on the manifesto. About 15 minutes. No agent for this exercise. The man
 
 | What | Link |
 |---|---|
-| Assessments | [course outline](../overview/course-outline.md#planned-assessment-todo-weights-tbd) |
+| Assessments | [course outline](../overview/course-outline.md#planned-assessment) |
 | Spec-plan-execution deck | [Input 2](lectures/05-community-and-records/Input-2-Records-spec-plan.md) |
 | Spec-plan-execution notes | [Input 2 speaker notes](lectures/05-community-and-records/Input-2-Records-spec-plan-speaker-notes.md) |
 | Spec-plan-execution research | [records research](lectures/05-community-and-records/records-spec-plan-research/research.md) |

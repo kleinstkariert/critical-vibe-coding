@@ -10,7 +10,7 @@ This course is a shared space for talking, experimenting, and thinking about AI 
 
 This page is a short orientation. It is not an install page.
 
-Assessments, the session map, and the short syllabus sheet are in the [course outline](course/overview/course-outline.md#planned-assessment-todo-weights-tbd).
+Assessments, the session map, and the short syllabus sheet are in the [course outline](course/overview/course-outline.md#planned-assessment).
 
 ## The course in one page
 
