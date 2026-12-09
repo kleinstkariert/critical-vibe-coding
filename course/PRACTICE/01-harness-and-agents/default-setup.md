@@ -391,7 +391,7 @@ Fallbacks: `nous/welcome` (one-shot), Nous Portal (`hermes setup --portal`), or 
 
 
 
-Next session: Karpathy and the harness, after the flattening input, then the Hermes install ([02 agent harness and wiki architecture](../../SESSIONS/02-agent-harness-and-wiki-architecture.md) · [course rhythm](../../SESSIONS/overview/course-rhythm.md)).
+Next session: Karpathy and the harness, after the flattening input, then the Hermes install ([02 agent harness and wiki architecture](../../SESSIONS/02-agent-harness-and-wiki-architecture.md) · [course rhythm](../../overview/course-rhythm.md)).
 
 
 

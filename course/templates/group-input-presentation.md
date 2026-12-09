@@ -6,7 +6,7 @@ canonical: true
 
 # Template: group input presentation
 
-*Instructions. One group gives one input of about 15 minutes, then the class discusses. The topics and sessions are fixed in the [course rhythm](../SESSIONS/overview/course-rhythm.md). Use course research and the [bibliography](../REFERENCES/bibliography.md), not only video. A group may present research instead of AI work. Delete these lines when you are done.*
+*Instructions. One group gives one input of about 15 minutes, then the class discusses. The topics and sessions are fixed in the [course rhythm](../overview/course-rhythm.md). Use course research and the [bibliography](../REFERENCES/bibliography.md), not only video. A group may present research instead of AI work. Delete these lines when you are done.*
 
 Guide: [minimum path](../PROJECT-WORK/01_minimum-path.md#required-input-presentations)
 

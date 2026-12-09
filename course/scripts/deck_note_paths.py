@@ -15,8 +15,16 @@ import re
 MD_PATH = re.compile(r"(?<![\w./&:*~$%@\\-])[\w./&@-]*[\w&@-]\.md(?![\w/-]|\.\w)")
 
 NOTE_PATH_FIXES = {
-    "course/course-outline.md": "course/SESSIONS/overview/course-outline.md",
-    "course/course-rhythm.md": "course/SESSIONS/overview/course-rhythm.md",
+    "course/course-outline.md": "course/overview/course-outline.md",
+    "course/course-rhythm.md": "course/overview/course-rhythm.md",
+    "course/SESSIONS/overview/course-outline.md": "course/overview/course-outline.md",
+    "course/SESSIONS/overview/course-rhythm.md": "course/overview/course-rhythm.md",
+    "course/SESSIONS/overview/timeline.md": "course/overview/timeline.md",
+    "course/course-map.md": "course/overview/course-map.md",
+    "course/overview/course-outline.md": "course/overview/course-outline.md",
+    "course/overview/course-rhythm.md": "course/overview/course-rhythm.md",
+    "course/overview/timeline.md": "course/overview/timeline.md",
+    "course/overview/course-map.md": "course/overview/course-map.md",
     "course/what-is-harness.md": "course/PRACTICE/01-harness-and-agents/what-is-harness.md",
     "course/what-is-lint.md": "course/PRACTICE/02-knowledge-bases/what-is-lint.md",
     "course/what-is-mcp.md": "course/PRACTICE/06-mcp-and-tools/what-is-mcp.md",

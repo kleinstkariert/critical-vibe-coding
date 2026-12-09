@@ -13,7 +13,7 @@ canonical: true
 
 *requirement* from the brief + teaching decisions of 2026-10-27 and 2026-11-09 (eight sessions). Parent: [timeline](timeline.md) · [course outline](course-outline.md).
 
-The check-in and the student input presentations are required. The personal manifesto is also required. Session 01 introduces it. Students develop it through the course and hand it in at the end. It names no product. It is not a week-1 deliverable. Named installs in the teacher column (Hermes, phone sync, Discord, MCP, hardware) are a *reference implementation* and a *demonstration*. The lecturer will install Hermes with the class. That install is *not required for assessment*. See [minimum path](../../PROJECT-WORK/01_minimum-path.md).
+The check-in and the student input presentations are required. The personal manifesto is also required. Session 01 introduces it. Students develop it through the course and hand it in at the end. It names no product. It is not a week-1 deliverable. Named installs in the teacher column (Hermes, phone sync, Discord, MCP, hardware) are a *reference implementation* and a *demonstration*. The lecturer will install Hermes with the class. That install is *not required for assessment*. See [minimum path](../PROJECT-WORK/01_minimum-path.md).
 
 **Slot:** **120 minutes**, **10:00 to 12:00**, with a **5 to 10 minute break**. Session files list **clock times** (not only durations).
 
@@ -53,18 +53,18 @@ Topics are fixed (9 Nov 2026) and chosen by the groups at the end of Session 01.
 - **Five input slots** for about 20 students → **groups of four** (or two pairs sharing one slot). Exact group size may change with enrolment.
 - One group per class, after the check-in
 - About **15 minutes** (target **10:20 to 10:35**), then discussion
-- Use course research + [references](../../REFERENCES/bibliography.md), not only YouTube. Students who do not want to use AI can do research and investigative work for the input.
+- Use course research + [references](../REFERENCES/bibliography.md), not only YouTube. Students who do not want to use AI can do research and investigative work for the input.
 
 ### Group ↔ session (humanities question → then the teacher's practical)
 
 | Session | Student input (theory / humanities) | Starting points | Teacher practice after (technical) |
 |---|---|---|---|
-| **02** | **Flattening.** AI kills the underground and it kills diversity? A statistical model reproduces the most shown, not reality, and makes it the norm. With AI and patriarchy, feminism and AI. | [flattening and the norm](../../THEORY/04-bias-flattening/flattening-and-the-norm.md) | Harness; LLM Wiki structure; model landscape; **Hermes install** with a free-to-use hosted endpoint |
-| **03** | **Closed versus open weights as power.** Who holds the power when weights are secret, and who when they are public? | [Prompting Guide for Critical Vibe Coding](../../PRACTICE/03-models-and-providers/prompting-guide-for-critical-vibe-coding.md) · [local gpu hardware for llms](../../../research/software&DataManagement/local-gpu-hardware-for-llms.md) | Practical install: a light Hermes Desktop install as an optional join-in, no Docker. Hardware paths and prompting are reading |
-| 04 | *No student-group input.* The class was a different check-in, then two teacher decks. | | Counter-strategies, then structures (folders, sandbox, VM, systems). [04 counter-strategies](../04-counter-strategies.md) |
-| **05** | **How dangerous is AI really?** Case: the Hugging Face incident (July 2026). After the elevator pitches. | [05 community and records](../05-community-and-records.md) · [visions fears regulation](../../THEORY/06-danger-and-risk/visions-fears-regulation.md) | Check-in, pitches, the student input, a short news slot, an open discussion, then community and team workflows. If time: records, spec, plan, execution, then a handwritten manifesto. |
-| **06** | **The ecology of AI.** | [ecology](../../THEORY/03-ecology-infrastructure/ecology.md) · [data centers energy ecology economy](../../../research/data-centers-energy-ecology-economy.md) | Agent as interface, as material, as canvas |
-| **07** | **Privacy: what happens with the data?** | [eu ai act and datenschutz](../../THEORY/05-privacy-regulation/eu-ai-act-and-datenschutz.md#decision-questions) · [default setup](../../PRACTICE/01-harness-and-agents/default-setup.md) §3 | Coding with agents across creative stacks (*proposal*) |
+| **02** | **Flattening.** AI kills the underground and it kills diversity? A statistical model reproduces the most shown, not reality, and makes it the norm. With AI and patriarchy, feminism and AI. | [flattening and the norm](../THEORY/04-bias-flattening/flattening-and-the-norm.md) | Harness; LLM Wiki structure; model landscape; **Hermes install** with a free-to-use hosted endpoint |
+| **03** | **Closed versus open weights as power.** Who holds the power when weights are secret, and who when they are public? | [Prompting Guide for Critical Vibe Coding](../PRACTICE/03-models-and-providers/prompting-guide-for-critical-vibe-coding.md) · [local gpu hardware for llms](../../research/software&DataManagement/local-gpu-hardware-for-llms.md) | Practical install: a light Hermes Desktop install as an optional join-in, no Docker. Hardware paths and prompting are reading |
+| 04 | *No student-group input.* The class was a different check-in, then two teacher decks. | | Counter-strategies, then structures (folders, sandbox, VM, systems). [04 counter-strategies](../SESSIONS/04-counter-strategies.md) |
+| **05** | **How dangerous is AI really?** Case: the Hugging Face incident (July 2026). | [05 community and records](../SESSIONS/05-community-and-records.md) · [visions fears regulation](../THEORY/06-danger-and-risk/visions-fears-regulation.md) | Check-in (30 min); online community or forum options (15 min); optional elevator pitches max 1 min each (20 min); student input (15 min); assessments and spec-plan-execution (20 to 30 min); optional Kanban and Academic-AI if time; handwritten manifesto (15 min). |
+| **06** | **The ecology of AI.** | [ecology](../THEORY/03-ecology-infrastructure/ecology.md) · [data centers energy ecology economy](../../research/data-centers-energy-ecology-economy.md) | Agent as interface, as material, as canvas |
+| **07** | **Privacy: what happens with the data?** | [eu ai act and datenschutz](../THEORY/05-privacy-regulation/eu-ai-act-and-datenschutz.md#decision-questions) · [default setup](../PRACTICE/01-harness-and-agents/default-setup.md) §3 | Coding with agents across creative stacks (*proposal*) |
 | 08 | *No input:* final presentations | | Finals |
 
 Suggested question stems (groups pick one and go deep):
@@ -92,11 +92,11 @@ Buffer is intentional: do not pack the break. Cut teacher framing before cutting
 
 ### Session 01 (exception)
 
-No student input; no ≥45 min install lab. Rough clock in [01 welcome and landscape](../01-welcome-and-landscape.md): check-in/opener → lecture with Q&A after each block → homework and choice of input topics. Break when the room needs it (about 10:50).
+No student input; no ≥45 min install lab. Rough clock in [01 welcome and landscape](../SESSIONS/01-welcome-and-landscape.md): check-in/opener → lecture with Q&A after each block → homework and choice of input topics. Break when the room needs it (about 10:50).
 
 ### Session 04 (exception)
 
-No student-group input. The check-in is not the usual two questions. The question is: name your counter strategies to cope with AI. Then Input 1, the counter-strategies deck, and Input 2, structures (folders, sandbox, VM, systems). This is not a presentation session. [04 counter-strategies](../04-counter-strategies.md)
+No student-group input. The check-in is not the usual two questions. The question is: name your counter strategies to cope with AI. Then Input 1, the counter-strategies deck, and Input 2, structures (folders, sandbox, VM, systems). This is not a presentation session. [04 counter-strategies](../SESSIONS/04-counter-strategies.md)
 
 ### Session 08 (exception)
 
@@ -106,7 +106,7 @@ No student input. The check-in still runs. The rest is the final presentations.
 
 ## 5. Crowding
 
-Eight sessions are tight. Session 02 (harness + wiki + landscape + install) is the densest. Session 05 names what moves if time runs out: the records input, then the handwritten manifesto. DIY hardware reading stays flipped to home.
+Eight sessions are tight. Session 02 (harness + wiki + landscape + install) is the densest. Session 05 names what moves if time runs out: the optional elevator pitches, then Kanban and Academic-AI. Spec-plan-execution stays in the main plan. DIY hardware reading stays flipped to home.
 
 ---
 
@@ -123,4 +123,4 @@ Eight sessions are tight. Session 02 (harness + wiki + landscape + install) is t
 | Medium | Prompting / reasoning | 03 |
 | Lower in-class | Multi-GPU shopping | 03 homework |
 
-"Working personal agent" in the table means the system in [minimum path](../../PROJECT-WORK/01_minimum-path.md). The full wiki, phone sync, and MCP are an *optional extension*.
+"Working personal agent" in the table means the system in [minimum path](../PROJECT-WORK/01_minimum-path.md). The full wiki, phone sync, and MCP are an *optional extension*.

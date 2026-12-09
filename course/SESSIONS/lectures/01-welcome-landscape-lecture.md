@@ -102,7 +102,7 @@ A third thread runs through both: **the agent as interface**. The setup itself i
 
 
 
-The course has **eight sessions** ([course outline](../overview/course-outline.md)). Session 4 is counter-strategies and structures (folders, sandbox, VM, systems). Final in Session 8 (architecture, one real use, a short reflection). No polished exhibition is expected by default.
+The course has **eight sessions** ([course outline](../../overview/course-outline.md)). Session 4 is counter-strategies and structures (folders, sandbox, VM, systems). Final in Session 8 (architecture, one real use, a short reflection). No polished exhibition is expected by default.
 
 
 
@@ -618,7 +618,7 @@ Practical. **Deep dive with the diagram explained part by part:** [default setup
 
 
 
-Groups of four (or two pairs) pick one session by next week. Each input runs about 15 minutes at the start of the session, followed by discussion. Sessions 04 and 08 have no student-group input. Session 04 is counter-strategies and structures. Session 08 is the final presentations. Rhythm and grading weight: [course rhythm](../overview/course-rhythm.md).
+Groups of four (or two pairs) pick one session by next week. Each input runs about 15 minutes at the start of the session, followed by discussion. Sessions 04 and 08 have no student-group input. Session 04 is counter-strategies and structures. Session 08 is the final presentations. Rhythm and grading weight: [course rhythm](../../overview/course-rhythm.md).
 
 
 

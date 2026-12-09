@@ -291,7 +291,7 @@ def build(out: Path = OUT_PPTX):
        question="Who came for the setup, and who for the politics?",
        note="Both tracks every week; neither is optional.\n"
             "Agent as interface: tools, memory and rules are artistic material, not only a production machine.\n"
-            "No polished exhibition expected by default. Eight sessions: course/SESSIONS/overview/course-outline.md")
+            "No polished exhibition expected by default. Eight sessions: course/overview/course-outline.md")
 
     # Block 2
     text_slide(prs, 2, "The chat window is the visible tip", [
@@ -699,7 +699,7 @@ def build(out: Path = OUT_PPTX):
        note="About 15 minutes per input, at the start of the session. Session 04 is project presentations, Session 08 the finals.\n"
             "Starting points: 02 course/THEORY/04-bias-flattening/flattening-and-the-norm.md; 03 research/software&DataManagement/local-gpu-hardware-for-llms.md and course/PRACTICE/03-models-and-providers/prompting-guide-for-critical-vibe-coding.md; "
             "05 Hugging Face and OpenAI incident reports, July 2026; 06 course/THEORY/03-ecology-infrastructure/ecology.md; 07 course/THEORY/05-privacy-regulation/eu-ai-act-and-datenschutz.md.\n"
-            "List and sources: course/SESSIONS/01-welcome-and-landscape.md and course/SESSIONS/overview/course-rhythm.md.")
+            "List and sources: course/SESSIONS/01-welcome-and-landscape.md and course/overview/course-rhythm.md.")
     text_slide(prs, None, "Practices for this semester", [
         "A provenance note per project: which model, which tools, who decided (how), where it ran (local, cloud...). "
         "→ a protocol for me :)",

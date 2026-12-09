@@ -1,8 +1,9 @@
 ---
+audience: archive
 title: Research. Community and team workflows
 session: 5
 updated: 2026-12-08
-status: current
+status: deprecated
 canonical: false
 ---
 
@@ -26,7 +27,7 @@ Links for Input 1. The deck does not copy these pages.
 - [What is OpenClaw](https://docs.openclaw.ai/help/faq/what-is-openclaw). Self-hosted gateway from chat apps to agents. A team can share one gateway. One gateway is one trust domain.
 - [Multi-agent routing](https://docs.openclaw.ai/concepts/multi-agent/). Isolated agents in one Gateway. A team preset creates a coordinator, a researcher, a writer, and a reviewer. Role text is in `AGENTS.md`.
 - [Teams](https://docs.openclaw.ai/start/teams). Shared sessions, owners, and the trust-domain limit.
-- Course note already in this repo: [Karpathy wiki and OpenClaw](../../../../../research/software%26DataManagement/karpathy-llm-wiki-and-openclaw.md).
+- Course note already in this repo: [Karpathy wiki and OpenClaw](../../../research/software%26DataManagement/karpathy-llm-wiki-and-openclaw.md).
 
 ## Hermes
 

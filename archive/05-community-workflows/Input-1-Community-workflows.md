@@ -1,11 +1,12 @@
 ---
+audience: archive
 title: Session 05. Input 1. Community and team workflows
 session: 5
 format: obsidian-slides
 slot: if time after the discussion
 css: cvc-slides
-status: current
-canonical: true
+status: deprecated
+canonical: false
 ---
 
 # Community and team workflows

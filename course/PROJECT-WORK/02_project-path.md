@@ -52,4 +52,4 @@ Students who chose research instead of AI use present their investigation.
 
 ## Related
 
-[Minimum path](01_minimum-path.md) · [Course rhythm](../SESSIONS/overview/course-rhythm.md) · [Timeline](../SESSIONS/overview/timeline.md#midpoint-and-final)
+[Minimum path](01_minimum-path.md) · [Course rhythm](../overview/course-rhythm.md) · [Timeline](../overview/timeline.md#midpoint-and-final)

@@ -53,7 +53,7 @@ At best, this work is part of your own art project.
 ## Required: input presentations
 
 You also give one input presentation with your group.
-The topics and the sessions are in the [course rhythm](../SESSIONS/overview/course-rhythm.md).
+The topics and the sessions are in the [course rhythm](../overview/course-rhythm.md).
 One group presents in sessions 2, 3, 5, 6, and 7.
 
 The presentation in session 8 uses the system above.

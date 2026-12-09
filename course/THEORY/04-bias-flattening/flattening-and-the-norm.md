@@ -231,7 +231,7 @@ The student group should test the thesis, not only repeat it.
 
 
 
-For the Session 02 pair or group (see [course rhythm](../../SESSIONS/overview/course-rhythm.md)):
+For the Session 02 pair or group (see [course rhythm](../../overview/course-rhythm.md)):
 
 
 

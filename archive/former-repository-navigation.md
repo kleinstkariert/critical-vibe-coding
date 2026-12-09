@@ -28,8 +28,8 @@ This GitHub repository is the **student-facing course pack** (syllabus, session 
 |---|---|
 | What you must do | [`../course/PROJECT-WORK/01_minimum-path.md`](../course/PROJECT-WORK/01_minimum-path.md) |
 | Install order (*optional extension*) | [`../course/PRACTICE/install-order.md`](../course/PRACTICE/install-order.md) |
-| Short syllabus / session map | [`../course/SESSIONS/overview/course-outline.md`](../course/SESSIONS/overview/course-outline.md) |
-| Full timeline + milestones | [`../course/SESSIONS/overview/timeline.md`](../course/SESSIONS/overview/timeline.md) |
+| Short syllabus / session map | [`../course/overview/course-outline.md`](../course/overview/course-outline.md) |
+| Full timeline + milestones | [`../course/overview/timeline.md`](../course/overview/timeline.md) |
 | Weekly session notes | [`../course/SESSIONS`](../course/SESSIONS) |
 | References & readings | [`../course/REFERENCES/bibliography.md`](../course/REFERENCES/bibliography.md) |
 | Prompting + choosing models | [`../course/PRACTICE/03-models-and-providers/prompting-guide-for-critical-vibe-coding.md`](../course/PRACTICE/03-models-and-providers/prompting-guide-for-critical-vibe-coding.md) |
@@ -51,7 +51,7 @@ The tool names in this map are a *demonstration*. They are *not required for ass
 | 7 | *To be decided* (proposal: coding with agents across creative stacks) | Privacy: what happens with the data? |
 | 8 | **Final** presentations (*proposal*) | |
 
-Details: [`../course/SESSIONS/overview/timeline.md`](../course/SESSIONS/overview/timeline.md) · [`../course/SESSIONS/overview/course-outline.md`](../course/SESSIONS/overview/course-outline.md) · cut sessions of the earlier 13-session plan: [timeline appendix](../course/SESSIONS/overview/timeline.md#where-the-old-13-session-plan-went)
+Details: [`../course/overview/timeline.md`](../course/overview/timeline.md) · [`../course/overview/course-outline.md`](../course/overview/course-outline.md) · cut sessions of the earlier 13-session plan: [timeline appendix](../course/overview/timeline.md#where-the-old-13-session-plan-went)
 
 ---
 
@@ -108,7 +108,7 @@ Patterns from theory + practice digital-art / AI seminars (not copies):
 - [HKUST AMCC5170 — Interactive Visual Art with Generative Models](https://amc.hkust.edu.hk/upload/2025-26%20Spring%20Course%20Info/26Spring_AMCC5170_Outline.pdf) — generative tooling → agents → ethics  
 - [UCLA — Cultural Automation with ML II](https://pkmital.com/home/teaching/ucla-cultural-automation-with-machine-learning-ii/) — theory + generative agents labs  
 - [SFPC — Handmade Datasets](https://sfpc.study/sessions/summer-26/handmade-datasets) — small cared-for knowledge as practice  
-- More in [`../course/SESSIONS/overview/timeline.md`](../course/SESSIONS/overview/timeline.md)
+- More in [`../course/overview/timeline.md`](../course/overview/timeline.md)
 
 ---
 

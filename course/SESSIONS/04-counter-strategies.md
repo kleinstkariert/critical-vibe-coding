@@ -10,7 +10,7 @@ canonical: true
 
 This is the class that happened. It is not a student presentation session.
 
-Parent: [timeline](overview/timeline.md) · Outline: [course outline](overview/course-outline.md) · Rhythm: [course rhythm](overview/course-rhythm.md)
+Parent: [timeline](../overview/timeline.md) · Outline: [course outline](../overview/course-outline.md) · Rhythm: [course rhythm](../overview/course-rhythm.md)
 
 **Slot:** 10:00 to 12:00.
 
@@ -32,7 +32,7 @@ Parent: [timeline](overview/timeline.md) · Outline: [course outline](overview/c
 
 This session does not use the usual check-in. The question is: name your counter strategies to cope with AI.
 
-The usual questions are not added on top of this one. The standing second question is: Tell about an experience you had regarding AI. The rule for other sessions stays in [course rhythm](overview/course-rhythm.md#1-check-in-every-session).
+The usual questions are not added on top of this one. The standing second question is: Tell about an experience you had regarding AI. The rule for other sessions stays in [course rhythm](../overview/course-rhythm.md#1-check-in-every-session).
 
 ## Input 1. Counter-strategies
 

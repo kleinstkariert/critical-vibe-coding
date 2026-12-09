@@ -304,7 +304,7 @@ Prompts:
 - Platform dependency: what breaks if a vendor changes pricing or policy?
 - Education and creative labour: deskilling vs. re-skilling claims
 
-Peer echo: [HKUST AMCC6500](https://amc.hkust.edu.hk/upload/2026-27%20Fall%20Course%20Info/AMCC6500I-Course_Outline.pdf) weeks on ghost labour / data enclosure; [Birkbeck Critical and Creative AI](https://www.bbk.ac.uk/courses/modules/sc04/SC04023S7) on automation and creative labour ([[../../SESSIONS/overview/timeline]]).
+Peer echo: [HKUST AMCC6500](https://amc.hkust.edu.hk/upload/2026-27%20Fall%20Course%20Info/AMCC6500I-Course_Outline.pdf) weeks on ghost labour / data enclosure; [Birkbeck Critical and Creative AI](https://www.bbk.ac.uk/courses/modules/sc04/SC04023S7) on automation and creative labour ([[../../overview/timeline]]).
 
 EU AI Act and the GDPR are separate topics (orientation, EN note, DE links): [[../05-privacy-regulation/eu-ai-act-and-datenschutz#decision-questions]]
 

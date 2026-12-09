@@ -11,8 +11,10 @@ Critical Vibe Coding is a seminar about living and working with AI in media-art 
 
 ## Where to go
 
-- [START-HERE](course/START-HERE.md): a short orientation
-- [SEMINAR](course/SEMINAR.md): how we meet and talk together
+- [AGENTS](AGENTS.md): rules for agents that edit this repository
+- [START-HERE](START-HERE.md): a short orientation
+- [SEMINAR](SEMINAR.md): how we meet and talk together
+- [Course outline](course/overview/course-outline.md): assessments and the short syllabus sheet
 - [THEORY](course/THEORY/README.md): critical and humanities notes
 - [PRACTICE](course/PRACTICE/README.md): technical notes
 - [SESSIONS](course/SESSIONS/README.md): the eight sessions

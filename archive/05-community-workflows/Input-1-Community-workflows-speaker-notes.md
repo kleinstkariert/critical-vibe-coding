@@ -7,6 +7,7 @@ This input follows the open discussion. The slides stay short. Speak from these 
 Research links: [community workflows research](community-workflows-research/research.md)
 
 ---
+audience: archive
 
 **Two uses of the word**
 
@@ -52,7 +53,7 @@ OpenClaw is a self-hosted gateway. It connects chat apps to coding agents. The d
 
 A team preset in the multi-agent docs creates a coordinator, a researcher, a writer, and a reviewer. The coordinator stays the person's point of contact. Specialists return work to the coordinator and do not delegate further. Role text lives in `AGENTS.md`.
 
-Course note, already in the repo: [Karpathy wiki and OpenClaw](../../../../research/software%26DataManagement/karpathy-llm-wiki-and-openclaw.md)
+Course note, already in the repo: [Karpathy wiki and OpenClaw](../../research/software%26DataManagement/karpathy-llm-wiki-and-openclaw.md)
 
 [What is OpenClaw](https://docs.openclaw.ai/help/faq/what-is-openclaw) · [Multi-agent](https://docs.openclaw.ai/concepts/multi-agent/)
 

@@ -10,7 +10,7 @@ canonical: true
 
 *optional extension. Not required for assessment.* The install is a *demonstration* of one *reference implementation*. Any one agent plus one folder meets [minimum path](../PROJECT-WORK/01_minimum-path.md). The input on closed versus open weights is required. *Locally runnable* is defined in [default setup](../PRACTICE/01-harness-and-agents/default-setup.md) §4. Other tools are compared in the [tool comparison](../../research/software&DataManagement/vibe-coding-tools-and-agent-environments.md).
 
-Parent: [timeline](overview/timeline.md) · Outline: [course outline](overview/course-outline.md) · Rhythm: [course rhythm](overview/course-rhythm.md) · Slides: [03 practical install slides](lectures/03-practical-install-slideshow/03-practical-install.md)
+Parent: [timeline](../overview/timeline.md) · Outline: [course outline](../overview/course-outline.md) · Rhythm: [course rhythm](../overview/course-rhythm.md) · Slides: [03 practical install slides](lectures/03-practical-install-slideshow/03-practical-install.md)
 
 This session was first planned as "Hardware paths, locally runnable models, prompting, chat versus reasoning". The hardware and prompting sections stay in this file as reading and as practice for later. The live class is: check-in, the student input, a bridge talk, a break, and then a light install that you can join or skip.
 
@@ -31,7 +31,7 @@ This session was first planned as "Hardware paths, locally runnable models, prom
 | Clock | Block |
 |---|---|
 | **10:00 to 10:20** | Check-in (listen only) |
-| **10:20 to 10:35** | Student input: **closed versus open weights as power** ([course rhythm](overview/course-rhythm.md)) |
+| **10:20 to 10:35** | Student input: **closed versus open weights as power** ([course rhythm](../overview/course-rhythm.md)) |
 | **10:35 to 10:55** | Bridge: why this install, what is optional, and the safety baseline ([install why](../PRACTICE/01-harness-and-agents/install-why.md)) |
 | **10:55 to 11:05** | Break |
 | **11:05 to 12:00** | **Optional join-in install**: light Hermes Desktop install, one guide for your system. No Docker. |
@@ -42,7 +42,7 @@ If you do not want to install, you can read the hardware section below, write th
 
 ## Check-in
 
-Listen only: [course rhythm](overview/course-rhythm.md#1-check-in-every-session).
+Listen only: [course rhythm](../overview/course-rhythm.md#1-check-in-every-session).
 
 ## Student input (theory / humanities): Closed versus open weights as power
 

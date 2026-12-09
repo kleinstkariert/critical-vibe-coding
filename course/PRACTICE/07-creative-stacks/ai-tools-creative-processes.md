@@ -13,7 +13,7 @@ canonical: true
 
 Source types: [references](../../REFERENCES/bibliography.md#source-types). A label names the source kind. It is not independent verification. Survey for Critical Vibe Coding (extra to the Hermes / Obsidian default stack). Not a recommendation to adopt everything. Labels: *technical suggestion*.
 
-Use with: [what is mcp](../06-mcp-and-tools/what-is-mcp.md) · [07 coding and creative stacks](../../SESSIONS/07-coding-and-creative-stacks.md) · CAD/3D table in [06 mcp and tools](../06-mcp-and-tools/what-is-mcp.md#cad-and-3d-servers-table-from-retired-session-06) · [course outline](../../SESSIONS/overview/course-outline.md). Session 05 is not the MCP class.
+Use with: [what is mcp](../06-mcp-and-tools/what-is-mcp.md) · [07 coding and creative stacks](../../SESSIONS/07-coding-and-creative-stacks.md) · CAD/3D table in [06 mcp and tools](../06-mcp-and-tools/what-is-mcp.md#cad-and-3d-servers-table-from-retired-session-06) · [course outline](../../overview/course-outline.md). Session 05 is not the MCP class.
 
 ---
 
@@ -69,7 +69,7 @@ Classroom: Meshy is the cleanest **agent-wired** example (session 5). Others = s
 | Video | Kling, Runway, Luma Dream Machine, Hailuo, Pika |
 | Audio / music / voice | Suno, Udio, ElevenLabs, Mureka |
 
-Peer-course list (HKUST AMCC6500) clusters these similarly — see [course outline](../../SESSIONS/overview/course-outline.md). Prefer **one** demo per modality over a zoo of accounts.
+Peer-course list (HKUST AMCC6500) clusters these similarly — see [course outline](../../overview/course-outline.md). Prefer **one** demo per modality over a zoo of accounts.
 
 ---
 

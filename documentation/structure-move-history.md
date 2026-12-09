@@ -26,7 +26,8 @@ The reasons for the structure, and its doubts, are on [why this structure](why-t
 |---|---|
 | `course/THEORY/` | Six topic folders plus an index for refusal and alternatives |
 | `course/PRACTICE/` | Eight technical folders, install guides for Windows, Linux and macOS, the starter knowledge base, and the [install order](../course/PRACTICE/install-order.md) |
-| `course/SESSIONS/` | Sessions 01 to 08, `overview/`, `lectures/` |
+| `course/overview/` | Course outline, rhythm, timeline, brief, course map |
+| `course/SESSIONS/` | Sessions 01 to 08 and `lectures/` |
 | `course/PROJECT-WORK/` | Numbered guide pages `01_` to `06_` and an index that explains the sequence |
 | `course/templates/` | Blank forms for the required documents, and an index |
 | `course/REFERENCES/` | Bibliography, primary sources, peer courses, tools and documentation, dated models, prices, limits and hardware, and `guidelines-and-handbooks/` |
@@ -372,8 +373,20 @@ Pass 1 ran in the working tree. Pass 2 ran independently in a fresh clone of the
 
 - Supply an official URL for the V 2.1 manual or the presentation if one becomes known. Until then the pages keep their present wording.
 - Confirm the folder name `research/software&DataManagement/` and the placement of `hardware/` inside it.
-- Review the three entry points: `README.md`, `course/START-HERE.md`, `course/SEMINAR.md`.
+- Review the three entry points: `README.md`, `START-HERE.md`, `SEMINAR.md` (root). Redirect stubs remain under `course/`.
 - Decide whether the removal of the four archive files and the structure proposal stays.
 - Merge. Nobody opened or merged a pull request from this branch.
 - Decide whether the teacher vault is synced, and how (additive only). Nothing was synced or deleted in the vault.
 - Decide whether to close pull requests 17 and 18.
+
+## Later move. 2026-12-09 entry and overview
+
+Working-tree move. Not committed in the worker run that recorded it.
+
+| From | To |
+|---|---|
+| `course/START-HERE.md` | `START-HERE.md` (stub left at old path) |
+| `course/SEMINAR.md` | `SEMINAR.md` (stub left at old path) |
+| `course/SESSIONS/overview/*` | `course/overview/*` |
+| `course/course-map.md` | `course/overview/course-map.md` |
+| `course/SESSIONS/lectures/05-community-and-records/Input-1-*` and `community-workflows-research/` | `archive/05-community-workflows/` |

@@ -13,7 +13,7 @@ The templates follow the order of the course. They do not require one agent arch
 | Order | Template | Use it for | Guide page |
 |---|---|---|---|
 | 1 | [Manifesto](manifesto.md) | The personal manifesto. Start in Session 01, hand in at the end | [Minimum path](../PROJECT-WORK/01_minimum-path.md#required-personal-manifesto) |
-| 2 | [Group input presentation](group-input-presentation.md) | Your group input in Session 02, 03, 05, 06 or 07 | [Minimum path](../PROJECT-WORK/01_minimum-path.md#required-input-presentations) and [course rhythm](../SESSIONS/overview/course-rhythm.md) |
+| 2 | [Group input presentation](group-input-presentation.md) | Your group input in Session 02, 03, 05, 06 or 07 | [Minimum path](../PROJECT-WORK/01_minimum-path.md#required-input-presentations) and [course rhythm](../overview/course-rhythm.md) |
 | 3 | [Project proposal](project-proposal.md) | The semester plan. Not Session 04 | [Project path](../PROJECT-WORK/02_project-path.md#proposal) |
 | 4 | [Midpoint check](midpoint-check.md) | The system as it stands. Not Session 04 | [Project path](../PROJECT-WORK/02_project-path.md#midpoint) |
 | 5 | [Provenance note and process log](provenance-note-and-log.md) | The record of task, model, tools, decisions and outcome | [Provenance](../PROJECT-WORK/03_provenance.md) |

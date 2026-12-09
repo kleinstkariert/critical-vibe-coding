@@ -1,4 +1,4 @@
-"""Regenerate course/course-map.md from the status fields of the documents.
+"""Regenerate course/overview/course-map.md from the status fields of the documents.
 
 The map follows the folder layout.
 The purpose of a page comes from its folder, its title, and its short description.
@@ -22,11 +22,15 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 COURSE = ROOT / "course"
-OUT = COURSE / "course-map.md"
-SCAN = [COURSE, ROOT / "archive", ROOT / "documentation"]
+OUT = COURSE / "overview" / "course-map.md"
+SCAN = [COURSE, ROOT / "archive", ROOT / "documentation", ROOT / "START-HERE.md", ROOT / "SEMINAR.md"]
 
 GROUPS = [
-    ("Course entry pages", lambda parts: len(parts) == 2 and parts[0] == "course"),
+    ("Course entry pages", lambda parts: (
+        (len(parts) == 1 and parts[0] in ("START-HERE.md", "SEMINAR.md", "README.md", "AGENTS.md"))
+        or (len(parts) == 2 and parts[0] == "course" and parts[1] in ("START-HERE.md", "SEMINAR.md"))
+    )),
+    ("Overview", lambda parts: parts[:2] == ("course", "overview")),
     ("Sessions", lambda parts: parts[:2] == ("course", "SESSIONS")),
     ("Theory", lambda parts: parts[:2] == ("course", "THEORY")),
     ("Practice", lambda parts: parts[:2] == ("course", "PRACTICE")),
@@ -76,7 +80,7 @@ def parse_date(value):
 
 
 def main(argv=None):
-    parser = argparse.ArgumentParser(description="Regenerate course/course-map.md.")
+    parser = argparse.ArgumentParser(description="Regenerate course/overview/course-map.md.")
     parser.add_argument("--verified-on", type=parse_date, metavar="YYYY-MM-DD",
                         help="date written to last_verified (default: today, local time)")
     parser.add_argument("--check", action="store_true",
@@ -86,9 +90,13 @@ def main(argv=None):
     rows = []
     paths = []
     for base in SCAN:
-        if base.exists():
+        if not base.exists():
+            continue
+        if base.is_file():
+            paths.append(base)
+        else:
             paths.extend(base.rglob("*.md"))
-    for path in sorted(paths):
+    for path in sorted(set(paths)):
         if path == OUT or "scripts" in path.parts:
             continue
         text = path.read_text(encoding="utf-8")
@@ -98,7 +106,7 @@ def main(argv=None):
         rows.append(
             {
                 "parts": path.relative_to(ROOT).parts,
-                "rel": Path(os.path.relpath(path, COURSE)).as_posix(),
+                "rel": Path(os.path.relpath(path, OUT.parent)).as_posix(),
                 "title": title_of(path, fields, body),
                 "status": fields.get("status", ""),
                 "canonical": fields.get("canonical", ""),
@@ -138,9 +146,9 @@ def main(argv=None):
             out.append(f"| [{row['title']}]({row['rel']}) | {row['status']} | {row['canonical']} |")
         out.append("")
     out.append(
-        "Research notes are listed in [the research index](../research/README.md). "
+        "Research notes are listed in [the research index](../../research/README.md). "
         "Software and data-management research starts at "
-        "[its index](../research/software&DataManagement/README.md)."
+        "[its index](../../research/software&DataManagement/README.md)."
     )
     out.append("")
     text = "\n".join(out)

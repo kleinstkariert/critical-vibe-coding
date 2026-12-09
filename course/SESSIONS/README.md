@@ -22,10 +22,10 @@ Each session starts with a listen-only check-in. See [SEMINAR](../SEMINAR.md).
 
 ## Overview pages
 
-- [Seminar brief](overview/00-brief.md)
-- [Course outline](overview/course-outline.md)
-- [Course rhythm](overview/course-rhythm.md): check-in, student inputs, time budget
-- [Timeline](overview/timeline.md): milestones, midpoint and final, where the old 13-session plan went
+- [Seminar brief](../overview/00-brief.md)
+- [Course outline](../overview/course-outline.md)
+- [Course rhythm](../overview/course-rhythm.md): check-in, student inputs, time budget
+- [Timeline](../overview/timeline.md): milestones, midpoint and final, where the old 13-session plan went
 
 ## Lecture material
 
