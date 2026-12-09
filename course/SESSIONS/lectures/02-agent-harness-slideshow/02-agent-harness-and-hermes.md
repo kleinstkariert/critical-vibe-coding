@@ -606,7 +606,7 @@ If you enable it later:
 3. The agent on chat can still use tools on the host. Treat chat as remote control.
 4. Signal needs extra local software (`signal-cli`). It is more work than Telegram.
 
-Full phone + Discord practice sits in Session 05. Today: know that the path exists.
+Phone sync and Discord are practice notes, not Session 05. Today: know that the path exists.
 
 ---
 

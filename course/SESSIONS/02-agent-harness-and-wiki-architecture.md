@@ -12,7 +12,7 @@ canonical: true
 
 Parent: [timeline](overview/timeline.md) · Outline: [course outline](overview/course-outline.md) · Rhythm: [course rhythm](overview/course-rhythm.md)
 
-First **practice** session after Session 01. A student group opens with the **flattening** input; harness, wiki structure, model landscape and the Hermes install are the teacher's. Prompting and chat versus reasoning: Session 03. Phone, Discord and MCP: Session 05.
+First **practice** session after Session 01. A student group opens with the **flattening** input; harness, wiki structure, model landscape and the Hermes install are the teacher's. Prompting and chat versus reasoning: Session 03. Session 05 is community, pitches, and records. Phone, Discord, and MCP stay in the practice notes.
 
 **Slot:** 10:00 to 12:00.
 
@@ -131,7 +131,7 @@ Karpathy pattern: [karpathy llm wiki and openclaw](../../research/software&DataM
 ### Obsidian's job
 
 - Human IDE for the filesystem (graph, mobile, clipper)
-- Sync to phone = harness reaches the street (Session 05)
+- Sync to phone = harness reaches the street. The how-to is a practice note, not Session 05.
 - The agent does **not** need Obsidian open to edit files; Obsidian is the viewer and editor for you
 
 How-to: [howto obsidian setup and sync](../PRACTICE/02-knowledge-bases/howto-obsidian-setup-and-sync.md)

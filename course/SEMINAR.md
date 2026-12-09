@@ -22,7 +22,7 @@ Every session begins with a check-in. We listen only. Nobody fixes anything duri
 Two prompts:
 
 1. How was your morning?
-2. What did you do with AI since we last met, and how was that experience?
+2. Tell about an experience you had regarding AI.
 
 Session 04 replaces these two prompts. The question is: name your counter strategies to cope with AI. Then the class follows the two decks. [04 counter-strategies](SESSIONS/04-counter-strategies.md) · [Input 1](SESSIONS/lectures/04-counter-strategies/Input-1-Counter-strategies.md) · [Input 2](SESSIONS/lectures/04-counter-strategies/Input-2-Agent-system.md)
 

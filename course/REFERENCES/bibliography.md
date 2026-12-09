@@ -108,7 +108,7 @@ Presentation style: [presentation style](../SESSIONS/lectures/presentation-style
 | Huberman Lab Clips — *Mental Health Risks of Using AI* (Dr K) | https://www.youtube.com/watch?v=sqYLH72eCg0 | Optional; sycophancy / psychosis risk — content warning |
 | Ezra Klein Show — *Is There an A.I. Bubble? A Debate.* | https://www.youtube.com/watch?v=9GLdGc9OX-A | Session 01 bubble / CapEx debate |
 | Richard Campbell — *After the AI Hype* (2026) | https://www.youtube.com/watch?v=uWnUnMphmPM | Skeptical build-out keynote |
-| YouTube — *MCP vs API Explained* | https://www.youtube.com/watch?v=kn6dxL53NkM | Session 05 / [what is mcp](../PRACTICE/06-mcp-and-tools/what-is-mcp.md) |
+| YouTube — *MCP vs API Explained* | https://www.youtube.com/watch?v=kn6dxL53NkM | [what is mcp](../PRACTICE/06-mcp-and-tools/what-is-mcp.md). Not Session 05. |
 | YouTube — *Stop Prompting Claude. Use Karpathy's Method Instead.* | https://www.youtube.com/watch?v=7zZy1QTvokM | STE / aircraft-manual prompting beat |
 
 ## Cognition / critical thinking (AI and brains)

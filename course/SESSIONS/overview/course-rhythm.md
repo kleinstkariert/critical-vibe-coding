@@ -26,7 +26,7 @@ The check-in and the student input presentations are required. The personal mani
 | Prompt | |
 |---|---|
 | 1 | How was your morning? |
-| 2 | What did you do with AI since we last met, and how was that experience? |
+| 2 | Tell about an experience you had regarding AI. |
 
 - **30 to 60 seconds per person** → about 20 students ≈ **10:00 to 10:20**
 - Visible timer; teacher models brevity
@@ -62,7 +62,7 @@ Topics are fixed (9 Nov 2026) and chosen by the groups at the end of Session 01.
 | **02** | **Flattening.** AI kills the underground and it kills diversity? A statistical model reproduces the most shown, not reality, and makes it the norm. With AI and patriarchy, feminism and AI. | [flattening and the norm](../../THEORY/04-bias-flattening/flattening-and-the-norm.md) | Harness; LLM Wiki structure; model landscape; **Hermes install** with a free-to-use hosted endpoint |
 | **03** | **Closed versus open weights as power.** Who holds the power when weights are secret, and who when they are public? | [Prompting Guide for Critical Vibe Coding](../../PRACTICE/03-models-and-providers/prompting-guide-for-critical-vibe-coding.md) · [local gpu hardware for llms](../../../research/software&DataManagement/local-gpu-hardware-for-llms.md) | Practical install: a light Hermes Desktop install as an optional join-in, no Docker. Hardware paths and prompting are reading |
 | 04 | *No student-group input.* The class was a different check-in, then two teacher decks. | | Counter-strategies, then structures (folders, sandbox, VM, systems). [04 counter-strategies](../04-counter-strategies.md) |
-| **05** | **How dangerous is AI really?** Case: the Hugging Face incident (July 2026) | [05 knowledge base phone discord](../05-knowledge-base-phone-discord.md) (links to both incident reports) · [visions fears regulation](../../THEORY/06-danger-and-risk/visions-fears-regulation.md) | Vault practice; phone sync; Discord bridge; MCP |
+| **05** | **How dangerous is AI really?** Case: the Hugging Face incident (July 2026). After the elevator pitches. | [05 community and records](../05-community-and-records.md) · [visions fears regulation](../../THEORY/06-danger-and-risk/visions-fears-regulation.md) | Check-in, pitches, the student input, a short news slot, an open discussion, then community and team workflows. If time: records, spec, plan, execution, then a handwritten manifesto. |
 | **06** | **The ecology of AI.** | [ecology](../../THEORY/03-ecology-infrastructure/ecology.md) · [data centers energy ecology economy](../../../research/data-centers-energy-ecology-economy.md) | Agent as interface, as material, as canvas |
 | **07** | **Privacy: what happens with the data?** | [eu ai act and datenschutz](../../THEORY/05-privacy-regulation/eu-ai-act-and-datenschutz.md#decision-questions) · [default setup](../../PRACTICE/01-harness-and-agents/default-setup.md) §3 | Coding with agents across creative stacks (*proposal*) |
 | 08 | *No input:* final presentations | | Finals |
@@ -106,7 +106,7 @@ No student input. The check-in still runs. The rest is the final presentations.
 
 ## 5. Crowding
 
-Eight sessions are tight. Session 02 (harness + wiki + landscape + install) and Session 05 (vault + phone + Discord + MCP) are the densest; both files name what moves to homework if time runs out. DIY hardware reading stays flipped to home.
+Eight sessions are tight. Session 02 (harness + wiki + landscape + install) is the densest. Session 05 names what moves if time runs out: the records input, then the handwritten manifesto. DIY hardware reading stays flipped to home.
 
 ---
 
@@ -114,11 +114,12 @@ Eight sessions are tight. Session 02 (harness + wiki + landscape + install) and 
 
 | Weight | Theme | Where |
 |---|---|---|
-| High | Working personal agent + wiki | 02, 03, 05 (**practice**), 08 (final presentation). Session 04 is counter-strategies and structures. |
+| High | Working personal agent + wiki | 02, 03, 08 (final presentation). Session 04 is counter-strategies and structures. Session 05 is community, pitches, and records. |
 | High | Check-in + humanities inputs | every week + groups |
 | High | Economy, ecology, labour | Session 01 lecture + inputs 03, 06, 07 |
 | Medium | Agent as interface, material, canvas | 06 |
-| Medium | MCP + creative stacks, coding | 05, 07 |
+| Medium | Community, records, and plans | 05 |
+| Medium | Creative stacks, coding | 07. MCP stays a practice note. |
 | Medium | Prompting / reasoning | 03 |
 | Lower in-class | Multi-GPU shopping | 03 homework |
 

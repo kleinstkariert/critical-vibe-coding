@@ -27,7 +27,8 @@ Regenerate it with `python course/scripts/generate-course-map.py --verified-on Y
 | [Session 02. Agent harness, wiki architecture, model landscape, Hermes install](SESSIONS/02-agent-harness-and-wiki-architecture.md) | current | true |
 | [Session 03. Practical install](SESSIONS/03-practical-install.md) | current | true |
 | [Session 04. Counter-strategies](SESSIONS/04-counter-strategies.md) | current | true |
-| [Session 05. Vault practice, phone sync, Discord bridge, MCP](SESSIONS/05-knowledge-base-phone-discord.md) | current | true |
+| [Session 05. Community, pitches, and records](SESSIONS/05-community-and-records.md) | current | true |
+| [Former Session 05 page. Vault, phone, Discord, MCP](SESSIONS/05-knowledge-base-phone-discord.md) | deprecated | false |
 | [Session 06. Agent as interface, as material, as canvas](SESSIONS/06-agent-as-interface.md) | current | true |
 | [Session 07. Coding with agents across creative stacks (proposal)](SESSIONS/07-coding-and-creative-stacks.md) | proposal | true |
 | [Session 08. Final presentations and closing check-in (proposal)](SESSIONS/08-final-presentations.md) | proposal | true |
@@ -40,6 +41,10 @@ Regenerate it with `python course/scripts/generate-course-map.py --verified-on Y
 | [Session 03 slideshow (Obsidian Slides)](SESSIONS/lectures/03-practical-install-slideshow/README.md) | current | true |
 | [Session 04. Input 1. Counter-strategies](SESSIONS/lectures/04-counter-strategies/Input-1-Counter-strategies.md) | current | true |
 | [Session 04. Input 2. A small agent system](SESSIONS/lectures/04-counter-strategies/Input-2-Agent-system.md) | current | true |
+| [Research. Community and team workflows](SESSIONS/lectures/05-community-and-records/community-workflows-research/research.md) | current | false |
+| [Session 05. Input 1. Community and team workflows](SESSIONS/lectures/05-community-and-records/Input-1-Community-workflows.md) | current | true |
+| [Session 05. Input 2. Records, spec, plan, execution](SESSIONS/lectures/05-community-and-records/Input-2-Records-spec-plan.md) | current | true |
+| [Research. Records, spec, plan, execution](SESSIONS/lectures/05-community-and-records/records-spec-plan-research/research.md) | current | false |
 | [Presentation and writing style (Schaufler / Quadrature)](SESSIONS/lectures/presentation-style.md) | current | false |
 | [Critical Vibe Coding — seminar brief](SESSIONS/overview/00-brief.md) | current | true |
 | [Critical Vibe Coding. Course outline](SESSIONS/overview/course-outline.md) | current | true |
@@ -157,6 +162,7 @@ Regenerate it with `python course/scripts/generate-course-map.py --verified-on Y
 
 | Page | Status | Canonical |
 |---|---|---|
+| [Session 05. Vault practice, phone sync, Discord bridge, MCP](../archive/05-knowledge-base-phone-discord.md) | deprecated | false |
 | [Former repository navigation](../archive/former-repository-navigation.md) | deprecated | false |
 | [Archive](../archive/README.md) | deprecated | false |
 

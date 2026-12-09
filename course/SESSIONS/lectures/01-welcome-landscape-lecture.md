@@ -168,7 +168,7 @@ A chat window is the visible tip of a large system. Kate Crawford and Vladan Jol
 
 | **Harness** | Everything around the model that you set up: tools, files, skills, rules. In this course, the harness is your material. |
 
-| **MCP** | **Model Context Protocol.** A standard plug between an agent and other apps and tools: calendar, browser, Blender, a database. Each app that offers an "MCP server" can be used by any agent that speaks the protocol. Open standard, introduced by Anthropic in 2024. Session 05: [what is mcp](../../PRACTICE/06-mcp-and-tools/what-is-mcp.md). Permissions and capability boundary: [what is mcp](../../PRACTICE/06-mcp-and-tools/what-is-mcp.md#permissions-and-capability-boundary). |
+| **MCP** | **Model Context Protocol.** A standard plug between an agent and other apps and tools: calendar, browser, Blender, a database. Each app that offers an "MCP server" can be used by any agent that speaks the protocol. Open standard, introduced by Anthropic in 2024. Practice note, not Session 05: [what is mcp](../../PRACTICE/06-mcp-and-tools/what-is-mcp.md). Permissions and capability boundary: [what is mcp](../../PRACTICE/06-mcp-and-tools/what-is-mcp.md#permissions-and-capability-boundary). |
 
 | **Sandbox** | A closed-off space where the agent can run code and change files without touching the rest of your computer: a container, a virtual machine, a locked folder. If the agent makes a mistake, the damage stays inside. Case in Session 05: the Hugging Face incident, where agents escaped their sandbox. |
 

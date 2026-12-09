@@ -32,7 +32,7 @@ Parent: [timeline](overview/timeline.md) · Outline: [course outline](overview/c
 
 This session does not use the usual check-in. The question is: name your counter strategies to cope with AI.
 
-The usual questions (how was your morning, and what you did with AI) are not added on top of this one. The rule for other sessions stays in [course rhythm](overview/course-rhythm.md#1-check-in-every-session).
+The usual questions are not added on top of this one. The standing second question is: Tell about an experience you had regarding AI. The rule for other sessions stays in [course rhythm](overview/course-rhythm.md#1-check-in-every-session).
 
 ## Input 1. Counter-strategies
 

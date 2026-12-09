@@ -40,7 +40,7 @@ Buffer is intentional: cut lecture depth before cutting the check-in.
 **Standing course check-in** (also used indoors from Session 02; listen only, 30 to 60 s per person; full rules [course rhythm](overview/course-rhythm.md)):
 
 1. How was your morning?
-2. What did you do with AI since we last met, and how was that experience?
+2. Tell about an experience you had regarding AI.
 
 For Session 01, expand into the longer prompts below (still listen-first):
 

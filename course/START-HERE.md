@@ -33,7 +33,7 @@ Details: [SEMINAR](SEMINAR.md) and [course rhythm](SESSIONS/overview/course-rhyt
 | 2 | [Agent harness, LLM Wiki structure, model landscape](SESSIONS/02-agent-harness-and-wiki-architecture.md) | Flattening |
 | 3 | [Practical install, open models, prompting](SESSIONS/03-practical-install.md) | Closed versus open weights as power |
 | 4 | [Counter-strategies, then structures](SESSIONS/04-counter-strategies.md) | None |
-| 5 | [Vault practice, phone sync, Discord bridge, MCP](SESSIONS/05-knowledge-base-phone-discord.md) | How dangerous is AI really? |
+| 5 | [Community, pitches, and records](SESSIONS/05-community-and-records.md) | How dangerous is AI really? |
 | 6 | [Agent as interface, as material, as canvas](SESSIONS/06-agent-as-interface.md) | The ecology of AI |
 | 7 | [Coding with agents across creative stacks (proposal)](SESSIONS/07-coding-and-creative-stacks.md) | Privacy: what happens with the data? |
 | 8 | [Final presentations (proposal)](SESSIONS/08-final-presentations.md) | None |

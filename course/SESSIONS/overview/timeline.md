@@ -60,7 +60,7 @@ The technical row names a *reference implementation*. The assessed system is too
 
 **Slot:** 10:00 to 12:00 (120 min) + 5 to 10 min break. Session files list **clock times**.
 
-Every class: **listen-only check-in**: (1) How was your morning? (2) What did you do with AI since we last met, how was your experience? Max 30 to 60 s per person.
+Every class: **listen-only check-in**: (1) How was your morning? (2) Tell about an experience you had regarding AI. Max 30 to 60 s per person.
 
 In Sessions 02, 03, 05, 06 and 07: one student **group** (about 15 min) brings a **humanities / political-economy** question (flattening, power, danger, ecology, privacy). Technical teaching is the **teacher** block after that. Full map: [course rhythm](course-rhythm.md).
 
@@ -76,7 +76,7 @@ Decision of 9 Nov 2026: eight sessions. Plans the eight sessions replace are rem
 | 2 | **Agent harness** → LLM Wiki / Obsidian structure → model landscape; **install Hermes** | Flattening | [02 agent harness and wiki architecture](../02-agent-harness-and-wiki-architecture.md) |
 | 3 | **Practical install**: optional join-in light Hermes Desktop install (no Docker); hardware paths, locally runnable models and prompting as reading | Closed versus open weights as power | [03 practical install](../03-practical-install.md) · [local gpu hardware for llms](../../../research/software&DataManagement/local-gpu-hardware-for-llms.md) |
 | 4 | Counter-strategies, then structures (folders, sandbox, VM, systems) | none | [04 counter-strategies](../04-counter-strategies.md) · [Input 1](../lectures/04-counter-strategies/Input-1-Counter-strategies.md) · [Input 2](../lectures/04-counter-strategies/Input-2-Agent-system.md) |
-| 5 | Vault practice; phone sync; Discord bridge; **MCP** | How dangerous is AI really? (Hugging Face incident) | [05 knowledge base phone discord](../05-knowledge-base-phone-discord.md) |
+| 5 | Community, pitches, and records | How dangerous is AI really? (Hugging Face incident), after the pitches | [05 community and records](../05-community-and-records.md) · [Input 1](../lectures/05-community-and-records/Input-1-Community-workflows.md) · [Input 2](../lectures/05-community-and-records/Input-2-Records-spec-plan.md) |
 | 6 | Agent as interface, as material, as canvas | The ecology of AI | [06 agent as interface](../06-agent-as-interface.md) |
 | 7 | *To be decided.* Proposal: coding with agents across creative stacks | Privacy: what happens with the data? | [07 coding and creative stacks](../07-coding-and-creative-stacks.md) |
 | 8 | *Proposal:* final presentations + closing check-in | none | [08 final presentations](../08-final-presentations.md) |
@@ -145,8 +145,8 @@ The course had 13 sessions before 9 Nov 2026. This table shows where each old se
 | 02 Agent harness and wiki architecture | `../02-agent-harness-and-wiki-architecture.md` | **02**, plus model landscape and Hermes install from old 03 |
 | 03 Models, prompting, install | removed | Model landscape and install are in **02**. Prompting and chat versus reasoning are in **03** |
 | 04 Local hardware and open LLMs | `../03-practical-install.md` | **03**, renamed |
-| 05 Knowledge base, phone, Discord | `../05-knowledge-base-phone-discord.md` | **05**, plus MCP from old 06 |
-| 06 MCP and tools | removed, see [[../../PRACTICE/06-mcp-and-tools/what-is-mcp#cad-and-3d-servers-table-from-retired-session-06|what is mcp]] | MCP basics moved to **05**. The CAD/3D MCP table moved to what is mcp and is linked from 05 and 07 |
+| 05 Knowledge base, phone, Discord | `../05-knowledge-base-phone-discord.md` | The old page is in [the archive](../../../archive/05-knowledge-base-phone-discord.md). Live **05** is community, pitches, and records. |
+| 06 MCP and tools | removed, see [[../../PRACTICE/06-mcp-and-tools/what-is-mcp#cad-and-3d-servers-table-from-retired-session-06|what is mcp]] | MCP stays in the practice note. It is not live Session 05. The CAD/3D table stays in what is mcp and is linked from 07 |
 | 07 Agent as interface | `../06-agent-as-interface.md` | **06**, renamed; adds "as material, as canvas" |
 | 08 Agents across creative stacks | `../07-coding-and-creative-stacks.md` | **07**, renamed; coding added (proposal, to be decided) |
 | 09 Midpoint demo and proposal | `../04-counter-strategies.md` | **04** is counter-strategies and structures, not that demo |

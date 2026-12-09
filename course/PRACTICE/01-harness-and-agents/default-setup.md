@@ -57,7 +57,7 @@ Source types: [references](../../REFERENCES/bibliography.md#source-types). A lab
 
 
 
-Related: [what is mcp](../06-mcp-and-tools/what-is-mcp.md#permissions-and-capability-boundary) (Model Context Protocol: connecting the agent to other apps, Session 05) · [what is lint](../02-knowledge-bases/what-is-lint.md) (checking the wiki) · Obsidian versus Joplin: [obsidian vs joplin hermes llmwiki](../../../research/software&DataManagement/obsidian-vs-joplin-hermes-llmwiki.md).
+Related: [what is mcp](../06-mcp-and-tools/what-is-mcp.md#permissions-and-capability-boundary) (Model Context Protocol: connecting the agent to other apps. Practice note, not Session 05.) · [what is lint](../02-knowledge-bases/what-is-lint.md) (checking the wiki) · Obsidian versus Joplin: [obsidian vs joplin hermes llmwiki](../../../research/software&DataManagement/obsidian-vs-joplin-hermes-llmwiki.md).
 
 
 

@@ -75,7 +75,7 @@ About 5 to 8 min + feedback (about 20 students; flag if the group is larger):
 
 
 
-1. **Agent architecture:** diagram or live walkthrough; Session 02 harness + Session 05 tools + `SCHEMA.md` ([llm wiki standard files](../PRACTICE/02-knowledge-bases/llm-wiki-standard-files.md) · [what is harness](../PRACTICE/01-harness-and-agents/what-is-harness.md))
+1. **Agent architecture:** diagram or live walkthrough; Session 02 harness + the tools you chose + `SCHEMA.md` ([llm wiki standard files](../PRACTICE/02-knowledge-bases/llm-wiki-standard-files.md) · [what is harness](../PRACTICE/01-harness-and-agents/what-is-harness.md))
 
 2. **Use:** one artistic or research scenario where the *setup* matters (Session 06 interface score)
 
