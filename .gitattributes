@@ -1,0 +1,23 @@
+# Line endings for this repository.
+#
+# Convention: LF inside git, CRLF in the working tree.
+# Git stores every text file with LF, so blobs are stable across machines and
+# GitHub shows no spurious diffs. Checkout writes CRLF, so the working copy and
+# the Obsidian vault mirror stay byte-identical on this Windows machine.
+#
+# The eol attribute outranks the per-machine core.autocrlf setting, so a
+# different editor or git install cannot flip these files back to LF.
+#
+# text=auto lets git detect binary files on its own. Images, PDFs and slide
+# decks are never converted.
+
+* text=auto eol=crlf
+
+# Never convert these, even if the detector misreads them.
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.pdf binary
+*.pptx binary
+*.odp binary
