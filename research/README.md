@@ -2,7 +2,7 @@
 title: Research index
 status: current
 canonical: false
-last_verified: 2026-12-09
+last_verified: 2026-12-10
 ---
 
 # Research index
@@ -32,3 +32,4 @@ A note is placed by its main purpose. A note about a tool is in `software&DataMa
 | [AI bubble and data centres](ai-bubble-productivity-datacenter.md) | Economy deep dive |
 | [Data centres, energy, ecology](data-centers-energy-ecology-economy.md) | Ecology deep dive |
 | [Non-Western AI narrations](non-western-ai-narrations/seed-and-annotated-sources.md) | China / Global South / decolonial AI source map |
+| [AGI capability limits and RSI](agi-capability-limits-and-rsi.md) | Foil to short-timeline AGI / RSI claims (Marcus, Helmer, Narayanan/Kapoor) |
