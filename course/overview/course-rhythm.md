@@ -11,11 +11,11 @@ canonical: true
 
 # Course rhythm
 
-*requirement* from the brief + teaching decisions of 2026-10-27 and 2026-11-09 (eight sessions). Parent: [timeline](timeline.md) · [course outline](course-outline.md).
+*requirement* from the brief + teaching decisions of 2026-10-27 and 2026-11-09 (eight sessions). Parent: [timeline](timeline.md) · Course outline: [course outline](course-outline.md).
 
 The check-in and the student input presentations are required. The personal manifesto is also required. Session 01 introduces it. Students develop it through the course and hand it in at the end. It names no product. It is not a week-1 deliverable. Named installs in the teacher column (Hermes, phone sync, Discord, MCP, hardware) are a *reference implementation* and a *demonstration*. The lecturer will install Hermes with the class. That install is *not required for assessment*. See [minimum path](../PROJECT-WORK/01_minimum-path.md).
 
-**Slot:** **120 minutes**, **10:00 to 12:00**, with a **5 to 10 minute break**. Session files list **clock times** (not only durations).
+**Slot:** **120 minutes**, **10:00 to 12:00**, with a **5 to 10 minute break**. Session files list **clock times** (not only durations). One exception so far: Session 06 runs 10:00 to 12:30 with no break, because it carries a cancelled session's content.
 
 ---
 
@@ -23,15 +23,19 @@ The check-in and the student input presentations are required. The personal mani
 
 **Listen only.** No fixing during the round.
 
-| Prompt | |
-|---|---|
-| 1 | How was your morning? |
-| 2 | Tell about an experience you had regarding AI. |
+One prompt: **How am I here today?**
 
 - **30 to 60 seconds per person** → about 20 students ≈ **10:00 to 10:20**
 - Visible timer; teacher models brevity
 - Themes on the board *after* the round if needed
-- Session 04 replaces both prompts. The question is: name your counter strategies to cope with AI. See [Session 04](#session-04-exception).
+- Session 04 replaces the prompt. The question is: name your counter strategies to cope with AI. See [Session 04](#session-04-exception).
+- Earlier plan had a second prompt, "Tell about an experience you had regarding AI". Removed on 2026-12-22. A student may have no AI experience to tell, and it doubled the length of the round.
+
+---
+
+## 1a. News ticker (first 2 minutes)
+
+The class opens with a 2-minute read of the latest AI news. The items come from the course news archive in the teacher vault, chosen by the lecturer before the session. It is an output of the archive, not a block. Setup and selection rules: see the teacher vault.
 
 ---
 
@@ -62,8 +66,8 @@ Topics are fixed (9 Nov 2026) and chosen by the groups at the end of Session 01.
 | **02** | **Flattening.** AI kills the underground and it kills diversity? A statistical model reproduces the most shown, not reality, and makes it the norm. With AI and patriarchy, feminism and AI. | [flattening and the norm](../THEORY/04-bias-flattening/flattening-and-the-norm.md) | Harness; LLM Wiki structure; model landscape; **Hermes install** with a free-to-use hosted endpoint |
 | **03** | **Closed versus open weights as power.** Who holds the power when weights are secret, and who when they are public? | [Prompting Guide for Critical Vibe Coding](../PRACTICE/03-models-and-providers/prompting-guide-for-critical-vibe-coding.md) · [local gpu hardware for llms](../../research/software&DataManagement/local-gpu-hardware-for-llms.md) | Practical install: a light Hermes Desktop install as an optional join-in, no Docker. Hardware paths and prompting are reading |
 | 04 | *No student-group input.* The class was a different check-in, then two teacher decks. | | Counter-strategies, then structures (folders, sandbox, VM, systems). [04 counter-strategies](../SESSIONS/04-counter-strategies.md) |
-| **05** | **How dangerous is AI really?** Case: the Hugging Face incident (July 2026). | [05 community and records](../SESSIONS/05-community-and-records.md) · [visions fears regulation](../THEORY/06-danger-and-risk/visions-fears-regulation.md) | Check-in (30 min); online community or forum options (15 min); optional elevator pitches max 1 min each (20 min); student input (15 min); assessments and spec-plan-execution (20 to 30 min); optional Kanban and Academic-AI if time; handwritten manifesto (15 min). |
-| **06** | **The ecology of AI.** | [ecology](../THEORY/03-ecology-infrastructure/ecology.md) · [data centers energy ecology economy](../../research/data-centers-energy-ecology-economy.md) | Agent as interface, as material, as canvas |
+| **05** | **Did not run** (lecturer ill). Its input on danger and its pitches moved to Session 06. | [05 community and records](../SESSIONS/05-community-and-records.md) | — |
+| **06** | **How dangerous is AI really?** (from Session 05) then **the ecology of AI**. Case: the Hugging Face incident (July 2026). | [visions fears regulation](../THEORY/06-danger-and-risk/visions-fears-regulation.md) · [ecology](../THEORY/03-ecology-infrastructure/ecology.md) · [data centers energy ecology economy](../../research/data-centers-energy-ecology-economy.md) | Community question, pitches, writing room, check-out. Agent as interface is deferred to a replacement date |
 | **07** | **Privacy: what happens with the data?** | [eu ai act and datenschutz](../THEORY/05-privacy-regulation/eu-ai-act-and-datenschutz.md#decision-questions) · [default setup](../PRACTICE/01-harness-and-agents/default-setup.md) §3 | Coding with agents across creative stacks (*proposal*) |
 | 08 | *No input:* final presentations | | Finals |
 
@@ -102,6 +106,10 @@ No student-group input. The check-in is not the usual two questions. The questio
 
 No student input. The check-in still runs. The rest is the final presentations.
 
+### Session 06 (exception, 2026-12-22)
+
+**10:00 to 12:30, no break.** Session 05 did not run, so Session 06 carries two student inputs (danger, then ecology), the community question, the elevator pitches, the handwritten writing room and the check-out. The Session 06 theme, agent as interface, is deferred to a replacement date. Clock: [06 community, two inputs, and the writing room](../SESSIONS/06-agent-as-interface.md).
+
 ---
 
 ## 5. Crowding
@@ -124,3 +132,31 @@ Eight sessions are tight. Session 02 (harness + wiki + landscape + install) is t
 | Lower in-class | Multi-GPU shopping | 03 homework |
 
 "Working personal agent" in the table means the system in [minimum path](../PROJECT-WORK/01_minimum-path.md). The full wiki, phone sync, and MCP are an *optional extension*.
+
+---
+
+## 7. Check-out (every session)
+
+**The last block of every session.** About 15 minutes for 20 students at 30 seconds each.
+
+Three questions, one round, each person:
+
+1. What did you like about the class?
+2. What did you not like about the class?
+3. What do you wish for next time?
+
+Order:
+
+- The lecturer goes **first** and states his own good and bad check-out, so the room sees the shape and the honesty expected.
+- Then each person, about 30 seconds.
+- Then the lecturer gives a **forecast of the next session**: what is planned and what to bring.
+- The forecast closes the session.
+
+Rules:
+
+- Listen only, like the check-in. No defence, no fixing, no reply to a point.
+- 30 seconds each. A visible timer, and the lecturer models brevity.
+- Write the answers down. What students wish for next time is input for the next plan.
+- This is a separate round from the closing check-in of Session 08, which looks back at the whole semester.
+
+Added 2026-12-22. The course did not have a check-out before, and it was missing.

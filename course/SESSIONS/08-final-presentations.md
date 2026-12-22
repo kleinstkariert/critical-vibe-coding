@@ -77,7 +77,7 @@ About 5 to 8 min + feedback (about 20 students; flag if the group is larger):
 
 1. **Agent architecture:** diagram or live walkthrough; Session 02 harness + the tools you chose + `SCHEMA.md` ([llm wiki standard files](../PRACTICE/02-knowledge-bases/llm-wiki-standard-files.md) · [what is harness](../PRACTICE/01-harness-and-agents/what-is-harness.md))
 
-2. **Use:** one artistic or research scenario where the *setup* matters (Session 06 interface score)
+2. **Use:** one artistic or research scenario where the *setup* matters (bounded by your [interface score](../PROJECT-WORK/05_interface-score.md))
 
 3. **Critical reflection:** platform, ecology, authorship, labour, regulation, bubble, flattening, privacy; cite a primary source (Session 01 deep dives, the student inputs)
 
