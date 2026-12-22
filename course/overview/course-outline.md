@@ -28,7 +28,7 @@ The technical object is a student-designed agentic production system. Hermes is 
 | Midpoint                        | Short concept of what you plan to hand in. Elevator pitch style. ([minimum path](../PROJECT-WORK/01_minimum-path.md)).                                                                         | 5            |
 | Final presentation (Session 08) | Architecture walkthrough + one artistic/research use + short critical reflection + spec - plan - execution                                                                                     | 15           |
 | Student input                   | One group input (Sessions 02, 03, 05, 06 or 07)                                                                                                                                                | 5            |
-| Seminar participation           | general attendance and activity, personal evaluation                                                                                                                                           | 45           |
+| Seminar participation           | general attendance and activity, personal evaluation                                                                                                                                           | 55           |
 
 ---
 
@@ -117,7 +117,7 @@ Peer-course patterns (not required texts): HKUST AMCC6500; Birkbeck Critical and
 
 ## Still open (*todo*)
 
-- Exact calendar, room, ECTS, grading weights
+- Exact calendar, room, ECTS
 - Session 07 focus (proposal: coding with agents) and Session 08 (proposal: finals)
 - Student group size for the five input slots
 - Model cost guidance for students

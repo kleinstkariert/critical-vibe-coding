@@ -125,7 +125,7 @@ Primary URLs: [Karpathy gist](https://gist.github.com/karpathy/442a6bf555914893e
 
 ## Still missing (open)
 
-- [ ] Exact semester calendar / room / ECTS / grading weights
+- [ ] Exact semester calendar / room / ECTS
 - [ ] Session 07 focus and Session 08 format (proposals in the session files)
 - [ ] Student group size for the five input slots
 - [x] Reading list: [references](../REFERENCES/bibliography.md) · Session 01 deep dives

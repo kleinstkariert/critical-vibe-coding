@@ -14,6 +14,14 @@ A bare file name or a short course/<name>.md form fails.
 
 Bare wikilinks never resolve into the external reference trees listed in
 EXTERNAL_TREES. Use the full path for those notes.
+
+Wikilinks to attachments (images, PDFs, decks) resolve by file name anywhere under
+the scanned trees. Obsidian resolves them by name, and an image is not a note. This
+is a notice, not a pass by path.
+
+A Markdown link destination may hold balanced parentheses, bare or inside angle
+brackets. Both https://example.org/a_(b) and <https://example.org/a_(b)> are read
+as one URL and skipped, not cut at the first ")".
 """
 
 import os
@@ -35,8 +43,16 @@ EXTERNAL_TREES = {"UnlearGestaltungAI_Mainz"}
 DECK_ROOT = Path("course") / "SESSIONS" / "lectures"
 DECK_NOTE_IGNORE = set()
 WIKI = re.compile(r"\[\[([^\]|#]*)(#[^\]|]+)?(\|[^\]]+)?\]\]")
-MD = re.compile(r"(?<!!)\[[^\]]*\]\(([^)]+)\)")
+MD_START = re.compile(r"(?<!!)\[[^\]]*\]\(\s*")
 FENCE = re.compile(r"^```", re.M)
+
+# Extensions that Obsidian treats as an attachment, not a note. A wikilink to one
+# resolves by file name, never by path.
+ATTACHMENT_EXTS = {
+    ".png", ".jpg", ".jpeg", ".gif", ".webp", ".svg", ".bmp", ".avif", ".heic",
+    ".pdf", ".mp3", ".mp4", ".m4a", ".wav", ".mov", ".webm",
+    ".pptx", ".odp", ".docx", ".xlsx", ".zip",
+}
 
 A_NS = "{http://schemas.openxmlformats.org/drawingml/2006/main}"
 P_NS = "{http://schemas.openxmlformats.org/presentationml/2006/main}"
@@ -116,6 +132,60 @@ def all_notes():
     return notes
 
 
+def all_attachments():
+    """Every non-note file under the scanned trees, keyed by lower file name."""
+    index = {}
+    for base in SCAN:
+        if not base.exists():
+            continue
+        for item in base.rglob("*"):
+            if item.is_file() and item.suffix.lower() in ATTACHMENT_EXTS:
+                index.setdefault(item.name.lower(), []).append(item)
+    return index
+
+
+def split_md_destination(text):
+    """Yield the destination of each Markdown link in text, balancing parentheses.
+
+    A plain regex stops at the first ")", which cuts
+    <https://example.org/a_(b)> to "<https://example.org/a_(b". Read the
+    destination by hand so a balanced pair, bare or inside angle brackets, stays whole.
+
+    A space is kept inside the destination. This pack writes anchors such as
+    (#Student inputs: choose a topic), and the earlier regex accepted them. A trailing
+    quoted title, as in ("the title"), is stripped after the scan.
+    """
+    for match in MD_START.finditer(text):
+        start = match.end()
+        if start < len(text) and text[start] == "<":
+            end = text.find(">", start + 1)
+            if end == -1:
+                continue
+            yield text[start + 1:end]
+            continue
+        depth = 0
+        index = start
+        while index < len(text):
+            char = text[index]
+            if char == "\\":
+                index += 2
+                continue
+            if char == "(":
+                depth += 1
+            elif char == ")":
+                if depth == 0:
+                    break
+                depth -= 1
+            index += 1
+        yield strip_title(text[start:index])
+
+
+def strip_title(destination):
+    """Drop a trailing "title", 'title' or (title) suffix from a link destination."""
+    match = re.match(r"""^(.*?)\s+(?:"[^"]*"|'[^']*'|\([^()]*\))$""", destination, re.S)
+    return match.group(1) if match else destination
+
+
 def find_note(source, target, strict=False):
     """Return (path or None, how). how is 'path', 'root', 'name' or ''."""
     target = target.strip().replace("\\", "/")
@@ -148,7 +218,7 @@ def find_note(source, target, strict=False):
     return None, ""
 
 
-def check_file(path, strict=False):
+def check_file(path, strict=False, attachments=None):
     """Return (broken, notices) as lists of strings."""
     text = path.read_text(encoding="utf-8")
     visible = outside_fences(text)
@@ -158,8 +228,17 @@ def check_file(path, strict=False):
     for match in WIKI.finditer(visible):
         target = (match.group(1) or "").rstrip("\\")
         anchor = (match.group(2) or "").lstrip("#")
-        dest, how = find_note(path, target, strict)
         label = match.group(0)[2:-2]
+        if Path(target).suffix.lower() in ATTACHMENT_EXTS:
+            resolved = (attachments if attachments is not None else all_attachments()).get(
+                Path(target).name.lower()
+            )
+            if not resolved:
+                broken.append(f"attachment not found: [[{label}]]")
+                continue
+            notices.append(f"attachment resolves by name: [[{label}]]")
+            continue
+        dest, how = find_note(path, target, strict)
         if dest is None:
             broken.append(f"wikilink not found: [[{label}]]")
             continue
@@ -172,9 +251,11 @@ def check_file(path, strict=False):
                 broken.append(f"wikilink heading not found: {anchor} in {dest.relative_to(ROOT).as_posix()}")
                 continue
         notices.append(f"wikilink works in Obsidian only: [[{label}]]")
-    for match in MD.finditer(visible):
-        url = match.group(1).strip()
-        if url.startswith(("http://", "https://", "mailto:")):
+    for url in split_md_destination(visible):
+        url = url.strip()
+        if not url:
+            continue
+        if url.startswith(("http://", "https://", "mailto:", "tel:")):
             continue
         path_part, _, anchor = url.partition("#")
         path_part = unquote(path_part)
@@ -316,14 +397,17 @@ def main():
     with_decks = "--no-decks" not in sys.argv
     problems_by_file = []
     notices = 0
+    attachment_notices = 0
     files = 0
     if not decks_only:
+        attachments = all_attachments()
         for path in sorted(set(all_notes())):
             if "scripts" in path.parts:
                 continue
             files += 1
-            broken, note = check_file(path, strict)
-            notices += len(note)
+            broken, note = check_file(path, strict, attachments)
+            attachment_notices += sum(1 for item in note if item.startswith("attachment resolves by name"))
+            notices += sum(1 for item in note if not item.startswith("attachment resolves by name"))
             if broken:
                 problems_by_file.append((path.relative_to(ROOT).as_posix(), broken))
         print(f"files scanned: {files}")
@@ -333,6 +417,7 @@ def main():
             for problem in problems:
                 print(f"  {problem}")
         print(f"\nnotices (wikilinks that work in Obsidian only): {notices}")
+        print(f"notices (attachments resolved by file name): {attachment_notices}")
     deck_problems = []
     if with_decks or decks_only:
         deck_problems, deck_count, strings = check_decks()

@@ -213,6 +213,72 @@ class DeckNoteTests(TempRepo):
         self.assertEqual((problems, decks), ([], 0))
 
 
+class MarkdownDestinationTests(TempRepo):
+    """A destination with balanced parentheses must not be cut at the first ")"."""
+
+    def test_angle_bracket_url_with_parentheses_is_one_url(self):
+        note = self.root / "course/SESSIONS/source.md"
+        write(note, "[(Very) Neural System](<https://example.org/proj/(very)-system>)\n")
+        broken, notices = checker.check_file(note, True)
+        self.assertEqual(broken, [])
+        self.assertEqual(notices, [])
+
+    def test_bare_url_with_parentheses_is_one_url(self):
+        note = self.root / "course/SESSIONS/source.md"
+        write(note, "See [wiki](https://example.org/wiki/Foo_(bar)).\n")
+        broken, _ = checker.check_file(note, True)
+        self.assertEqual(broken, [])
+
+    def test_title_suffix_is_ignored(self):
+        write(self.root / "course/PRACTICE/plain-note.md", "# Plain\n")
+        note = self.root / "course/SESSIONS/source.md"
+        write(note, "See [n](../PRACTICE/plain-note.md \"the title\").\n")
+        broken, _ = checker.check_file(note, True)
+        self.assertEqual(broken, [])
+
+    def test_relative_path_with_parentheses_still_checked(self):
+        note = self.root / "course/SESSIONS/source.md"
+        write(note, "See [gone](../PRACTICE/note_(old).md).\n")
+        broken, _ = checker.check_file(note, True)
+        self.assertEqual(broken, ["markdown link not found (case must match): ../PRACTICE/note_(old).md"])
+
+    def test_wrong_case_still_fails(self):
+        write(self.root / "course/PRACTICE/plain-note.md", "# Plain\n")
+        note = self.root / "course/SESSIONS/source.md"
+        write(note, "See [bad](../practice/plain-note.md).\n")
+        broken, _ = checker.check_file(note, True)
+        self.assertEqual(broken, ["markdown link not found (case must match): ../practice/plain-note.md"])
+
+
+class AttachmentWikilinkTests(TempRepo):
+    """An image or PDF wikilink resolves by file name, because Obsidian does that."""
+
+    def setUp(self):
+        super().setUp()
+        self.images = self.root / "course/SESSIONS/images"
+        self.images.mkdir(parents=True)
+        (self.images / "Pasted image 20261202231749.png").write_bytes(b"png")
+
+    def check(self, link):
+        note = self.root / "course/SESSIONS/source.md"
+        write(note, f"![[{link}]]\n")
+        return checker.check_file(note, True)
+
+    def test_existing_attachment_resolves(self):
+        broken, notices = self.check("Pasted image 20261202231749.png|230")
+        self.assertEqual(broken, [])
+        self.assertEqual(notices, ["attachment resolves by name: [[Pasted image 20261202231749.png|230]]"])
+
+    def test_missing_attachment_fails(self):
+        broken, notices = self.check("Pasted image 20260101000000.png")
+        self.assertEqual(broken, ["attachment not found: [[Pasted image 20260101000000.png]]"])
+        self.assertEqual(notices, [])
+
+    def test_attachment_is_not_resolved_as_a_note(self):
+        broken, _ = self.check("Pasted image 20261202231749")
+        self.assertEqual(broken, ["wikilink not found: [[Pasted image 20261202231749]]"])
+
+
 def string_constants(node):
     return [sub.value for sub in ast.walk(node) if isinstance(sub, ast.Constant) and isinstance(sub.value, str)]
 
