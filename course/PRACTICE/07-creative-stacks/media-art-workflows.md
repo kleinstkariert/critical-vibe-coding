@@ -92,7 +92,7 @@ The slide (the lecturer's edit, 11 Nov 2026) names five: speed, democratization,
 
 
 
-- Choosing which tools to connect and which to leave out is designing the agent's interface (Session [05](../../SESSIONS/05-knowledge-base-phone-discord.md)).
+- Choosing which tools to connect and which to leave out is designing the agent's interface (Session [05](../../SESSIONS/05-community-and-records.md)).
 
 - *unverified lead (course survey, 2026-10):* Node canvases such as Figma Weave and FLORA turn AI workflows into graphs. The open question is who owns the graph.
 
@@ -144,7 +144,7 @@ The slide (the lecturer's edit, 11 Nov 2026) names five: speed, democratization,
 
 | **Interface score** | One page: the agent's roles, tools, memory and taboos. Compare it with the real schema and tool list. | [06](../../SESSIONS/06-agent-as-interface.md) |
 
-| **Human-only pages** | Your artistic voice lives in pages the agent may read but not write. Set this in the schema. | [05](../../SESSIONS/05-knowledge-base-phone-discord.md) |
+| **Human-only pages** | Your artistic voice lives in pages the agent may read but not write. Set this in the schema. | [05](../../SESSIONS/05-community-and-records.md) |
 
 | **Cloud versus local** | Run the same task on a cloud model and a local one. Log tokens, time, quality, and where the cloud call probably ran. | [03](../../SESSIONS/03-practical-install.md) |
 

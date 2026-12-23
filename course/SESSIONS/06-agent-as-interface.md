@@ -8,9 +8,9 @@ canonical: true
 
 # Session 06. Community, two inputs, and the writing room
 
-Session 05 did not run. This session carries its two required blocks, the student input on danger and the elevator pitches. It keeps its own student input on the ecology of AI. The slot is longer than usual and has no break.
+This session carries two student inputs, the student input on danger and the one on the ecology of AI. It also carries the community question, the elevator pitches, the handwritten writing room and the check-out. The slot is longer than usual and has no break.
 
-Parent: [timeline](../overview/timeline.md) · Rhythm: [course rhythm](../overview/course-rhythm.md) · Cancelled plan: [05 community and records](05-community-and-records.md)
+Parent: [timeline](../overview/timeline.md) · Rhythm: [course rhythm](../overview/course-rhythm.md) · Session 05: [05 community and records](05-community-and-records.md)
 
 **Slot:** 10:00 to 12:30 (150 minutes). No break.
 

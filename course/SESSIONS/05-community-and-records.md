@@ -1,16 +1,14 @@
 ---
-title: Session 05. Community, pitches, and records (not taught)
+title: Session 05. Community, pitches, and records
 session: 5
-updated: 2026-12-22
-status: proposal
-canonical: false
+updated: 2026-12-23
+status: current
+canonical: true
 ---
 
-# Session 05. Community, pitches, and records (not taught)
+# Session 05. Community, pitches, and records
 
-**This session did not run.** The lecturer was ill. The plan stays here as a record. Its two required blocks moved to [Session 06](06-agent-as-interface.md): the student input on how dangerous AI is, and the elevator pitches. The community question also moved there. The assessments and spec-plan-execution block is held in reserve for the next session that has room.
-
-The earlier page, on vault practice, phone sync, Discord, and MCP, is kept in [the archive](../../archive/05-knowledge-base-phone-discord.md). The canceled community-agent presentation draft is in [archive/05-community-workflows](../../archive/05-community-workflows/).
+This session ran. The earlier page, on vault practice, phone sync, Discord, and MCP, is kept in [the archive](../../archive/05-knowledge-base-phone-discord.md). The canceled community-agent presentation draft is in [archive/05-community-workflows](../../archive/05-community-workflows/).
 
 Parent: [timeline](../overview/timeline.md) · Outline: [course outline](../overview/course-outline.md) · Rhythm: [course rhythm](../overview/course-rhythm.md)
 

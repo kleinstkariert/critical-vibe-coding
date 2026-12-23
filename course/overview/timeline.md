@@ -76,7 +76,7 @@ Decision of 9 Nov 2026: eight sessions. Plans the eight sessions replace are rem
 | 2 | **Agent harness** → LLM Wiki / Obsidian structure → model landscape; **install Hermes** | Flattening | [02 agent harness and wiki architecture](../SESSIONS/02-agent-harness-and-wiki-architecture.md) |
 | 3 | **Practical install**: optional join-in light Hermes Desktop install (no Docker); hardware paths, locally runnable models and prompting as reading | Closed versus open weights as power | [03 practical install](../SESSIONS/03-practical-install.md) · [local gpu hardware for llms](../../research/software&DataManagement/local-gpu-hardware-for-llms.md) |
 | 4 | Counter-strategies, then structures (folders, sandbox, VM, systems) | none | [04 counter-strategies](../SESSIONS/04-counter-strategies.md) · [Input 1](../SESSIONS/lectures/04-counter-strategies/Input-1-Counter-strategies.md) · [Input 2](../SESSIONS/lectures/04-counter-strategies/Input-2-Agent-system.md) |
-| 5 | Community, pitches, and records (**did not run**) | How dangerous is AI really? (moved to Session 06) | [05 community and records](../SESSIONS/05-community-and-records.md) · [Input 2](../SESSIONS/lectures/05-community-and-records/Input-2-Records-spec-plan.md) |
+| 5 | Community, pitches, and records | How dangerous is AI really? | [05 community and records](../SESSIONS/05-community-and-records.md) · [Input 2](../SESSIONS/lectures/05-community-and-records/Input-2-Records-spec-plan.md) |
 | 6 | Community, two inputs, and the writing room (10:00 to 12:30, no break) | How dangerous is AI really? then the ecology of AI | [06 community, two inputs, and the writing room](../SESSIONS/06-agent-as-interface.md) |
 | 7 | *To be decided.* Proposal: coding with agents across creative stacks | Privacy: what happens with the data? | [07 coding and creative stacks](../SESSIONS/07-coding-and-creative-stacks.md) |
 | 8 | *Proposal:* final presentations + closing check-in | none | [08 final presentations](../SESSIONS/08-final-presentations.md) |
@@ -145,7 +145,7 @@ The course had 13 sessions before 9 Nov 2026. This table shows where each old se
 | 02 Agent harness and wiki architecture | `../SESSIONS/02-agent-harness-and-wiki-architecture.md` | **02**, plus model landscape and Hermes install from old 03 |
 | 03 Models, prompting, install | removed | Model landscape and install are in **02**. Prompting and chat versus reasoning are in **03** |
 | 04 Local hardware and open LLMs | `../SESSIONS/03-practical-install.md` | **03**, renamed |
-| 05 Knowledge base, phone, Discord | `../SESSIONS/05-knowledge-base-phone-discord.md` | The old page is in [the archive](../../archive/05-knowledge-base-phone-discord.md). Live **05** is community, pitches, and records. |
+| 05 Knowledge base, phone, Discord | removed | The old page is in [the archive](../../archive/05-knowledge-base-phone-discord.md). Live **05** is community, pitches, and records. |
 | 06 MCP and tools | removed, see [[../PRACTICE/06-mcp-and-tools/what-is-mcp#cad-and-3d-servers-table-from-retired-session-06|what is mcp]] | MCP stays in the practice note. It is not live Session 05. The CAD/3D table stays in what is mcp and is linked from 07 |
 | 07 Agent as interface | `../SESSIONS/06-agent-as-interface.md` | **06**, renamed; adds "as material, as canvas" |
 | 08 Agents across creative stacks | `../SESSIONS/07-coding-and-creative-stacks.md` | **07**, renamed; coding added (proposal, to be decided) |
