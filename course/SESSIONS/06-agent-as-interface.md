@@ -8,7 +8,7 @@ canonical: true
 
 # Session 06. Community, two inputs, and the writing room
 
-This session carries two student inputs, the student input on danger and the one on the ecology of AI. It also carries the community question, the elevator pitches, the handwritten writing room and the check-out. The slot is longer than usual and has no break.
+This session carries the two blocks that Session 05 could not deliver: the student input on how dangerous AI is, and the elevator pitches. It also carries the community question and its own student input on the ecology of AI, the handwritten writing room and the check-out. The slot is longer than usual and has no break.
 
 Parent: [timeline](../overview/timeline.md) · Rhythm: [course rhythm](../overview/course-rhythm.md) · Session 05: [05 community and records](05-community-and-records.md)
 

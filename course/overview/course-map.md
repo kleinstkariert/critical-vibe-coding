@@ -36,7 +36,7 @@ Regenerate it with `python course/scripts/generate-course-map.py --verified-on Y
 | [Session 02. Agent harness, wiki architecture, model landscape, Hermes install](../SESSIONS/02-agent-harness-and-wiki-architecture.md) | current | true |
 | [Session 03. Practical install](../SESSIONS/03-practical-install.md) | current | true |
 | [Session 04. Counter-strategies](../SESSIONS/04-counter-strategies.md) | current | true |
-| [Session 05. Community, pitches, and records](../SESSIONS/05-community-and-records.md) | current | true |
+| [Session 05. Community, pitches, and records (did not run)](../SESSIONS/05-community-and-records.md) | proposal | false |
 | [Session 06. Community, two inputs, and the writing room](../SESSIONS/06-agent-as-interface.md) | current | true |
 | [Session 07. Coding with agents across creative stacks (proposal)](../SESSIONS/07-coding-and-creative-stacks.md) | proposal | true |
 | [Session 08. Final presentations and closing check-in (proposal)](../SESSIONS/08-final-presentations.md) | proposal | true |
