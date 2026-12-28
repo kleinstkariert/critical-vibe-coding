@@ -17,7 +17,7 @@ Each session starts with a listen-only check-in. See [SEMINAR](../SEMINAR.md).
 | 4 | [Counter-strategies, then structures (folders, sandbox, VM, systems)](04-counter-strategies.md) |
 | 5 | [Community, pitches, and records (did not run)](05-community-and-records.md) |
 | 6 | [Danger and ecology of AI](06-danger-and-ecology-of-AI.md) |
-| 7 | [Coding with agents across creative stacks](07-coding-and-creative-stacks.md) |
+| 7 | [Spec, plan, ADR and execution](07-spec-plan-adr-execution.md) |
 | 8 | [Final presentations and closing check-in (proposal)](08-final-presentations.md) |
 
 ## Overview pages

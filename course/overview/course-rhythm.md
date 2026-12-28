@@ -68,7 +68,7 @@ Topics are fixed (9 Nov 2026) and chosen by the groups at the end of Session 01.
 | 04 | *No student-group input.* The class was a different check-in, then two teacher decks. | | Counter-strategies, then structures (folders, sandbox, VM, systems). [04 counter-strategies](../SESSIONS/04-counter-strategies.md) |
 | **05** | **Did not run** (lecturer ill). Its input on danger and its pitches moved to Session 06. | [05 community and records](../SESSIONS/05-community-and-records.md) | — |
 | **06** | **How dangerous is AI really?** (from Session 05) then **the ecology of AI**. Case: the Hugging Face incident (July 2026). | [visions fears regulation](../THEORY/06-danger-and-risk/visions-fears-regulation.md) · [ecology](../THEORY/03-ecology-infrastructure/ecology.md) · [data centers energy ecology economy](../../research/data-centers-energy-ecology-economy.md) | Community question, pitches, writing room, check-out. Agent as interface is deferred to a replacement date |
-| **07** | **Privacy: what happens with the data?** | [eu ai act and datenschutz](../THEORY/05-privacy-regulation/eu-ai-act-and-datenschutz.md#decision-questions) · [default setup](../PRACTICE/01-harness-and-agents/default-setup.md) §3 | Coding with agents across creative stacks |
+| **07** | **Privacy: what happens with the data?** | [eu ai act and datenschutz](../THEORY/05-privacy-regulation/eu-ai-act-and-datenschutz.md#decision-questions) · [default setup](../PRACTICE/01-harness-and-agents/default-setup.md) §3 | Spec, plan, ADR and execution: project structure as harness structure |
 | 08 | *No input:* final presentations | | Finals |
 
 Suggested question stems (groups pick one and go deep):
@@ -127,7 +127,7 @@ Eight sessions are tight. Session 02 (harness + wiki + landscape + install) is t
 | High | Economy, ecology, labour | Session 01 lecture + inputs 03, 06, 07 |
 | Medium | Agent as interface, material, canvas | 06 |
 | Medium | Community, records, and plans | 05 |
-| Medium | Creative stacks, coding | 07. MCP stays a practice note. |
+| Medium | Spec, plan, ADR and execution | 07. MCP stays a practice note. |
 | Medium | Prompting / reasoning | 03 |
 | Lower in-class | Multi-GPU shopping | 03 homework |
 

@@ -38,7 +38,7 @@ Regenerate it with `python course/scripts/generate-course-map.py --verified-on Y
 | [Session 04. Counter-strategies](../SESSIONS/04-counter-strategies.md) | current | true |
 | [Session 05. Community, pitches, and records (did not run)](../SESSIONS/05-community-and-records.md) | proposal | false |
 | [Session 06. Danger and ecology of AI](../SESSIONS/06-danger-and-ecology-of-AI.md) | current | true |
-| [Session 07. Coding with agents across creative stacks](../SESSIONS/07-coding-and-creative-stacks.md) | current | true |
+| [Session 07. Spec, plan, ADR and execution](../SESSIONS/07-spec-plan-adr-execution.md) | current | true |
 | [Session 08. Final presentations and closing check-in (proposal)](../SESSIONS/08-final-presentations.md) | proposal | true |
 | [Session 01: Classroom lecture (welcome and landscape)](../SESSIONS/lectures/01-welcome-landscape-lecture.md) | current | true |
 | [Sources (no duplicates here)](../SESSIONS/lectures/01-welcome-landscape-slideshow/NOTES.md) | current | false |

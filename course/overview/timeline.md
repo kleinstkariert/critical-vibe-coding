@@ -78,7 +78,7 @@ Decision of 9 Nov 2026: eight sessions. Plans the eight sessions replace are rem
 | 4 | Counter-strategies, then structures (folders, sandbox, VM, systems) | none | [04 counter-strategies](../SESSIONS/04-counter-strategies.md) · [Input 1](../SESSIONS/lectures/04-counter-strategies/Input-1-Counter-strategies.md) · [Input 2](../SESSIONS/lectures/04-counter-strategies/Input-2-Agent-system.md) |
 | 5 | Community, pitches, and records (**did not run**) | How dangerous is AI really? (moved to Session 06) | [05 community and records](../SESSIONS/05-community-and-records.md) · [Input 2](../SESSIONS/lectures/05-community-and-records/Input-2-Records-spec-plan.md) |
 | 6 | Danger and ecology of AI (10:00 to 12:30, no break) | How dangerous is AI really? then the ecology of AI | [06 danger and ecology of AI](../SESSIONS/06-danger-and-ecology-of-AI.md) |
-| 7 | Coding with agents across creative stacks (10:00 to 12:30, no break) | Privacy: what happens with the data? | [07 coding and creative stacks](../SESSIONS/07-coding-and-creative-stacks.md) |
+| 7 | Spec, plan, ADR and execution (10:00 to 12:30, no break) | Privacy: what happens with the data? | [07 spec, plan, ADR and execution](../SESSIONS/07-spec-plan-adr-execution.md) |
 | 8 | *Proposal:* final presentations + closing check-in | none | [08 final presentations](../SESSIONS/08-final-presentations.md) |
 
 *Crowding:* eight sessions are tight. Sessions 02 and 05 are the densest; their files name what moves to homework. Analysis: [course rhythm](course-rhythm.md#5-crowding).
@@ -148,7 +148,7 @@ The course had 13 sessions before 9 Nov 2026. This table shows where each old se
 | 05 Knowledge base, phone, Discord | removed | The old page is in [the archive](../../archive/05-knowledge-base-phone-discord.md). Live **05** is community, pitches, and records. |
 | 06 MCP and tools | removed, see [[../PRACTICE/06-mcp-and-tools/what-is-mcp#cad-and-3d-servers-table-from-retired-session-06|what is mcp]] | MCP stays in the practice note. It is not live Session 05. The CAD/3D table stays in what is mcp and is linked from 07 |
 | 07 Agent as interface | `../SESSIONS/06-danger-and-ecology-of-AI.md` | **06**, renamed; adds "as material, as canvas" |
-| 08 Agents across creative stacks | `../SESSIONS/07-coding-and-creative-stacks.md` | **07**, renamed; coding added |
+| 08 Agents across creative stacks | `../SESSIONS/07-spec-plan-adr-execution.md` | **07**, renamed to spec, plan, ADR and execution |
 | 09 Midpoint demo and proposal | `../SESSIONS/04-counter-strategies.md` | **04** is counter-strategies and structures, not that demo |
 | 10 Authorship, labour, platforms | removed, see [[../THEORY/02-labour-authorship/labour#retired-session-10-prompts-readings-and-practical|labour]] | Labour taught in Session 01 Block 6; privacy and data as the student input in **07**; provenance stays in the project pages, not in **04** |
 | 11 Ecology, when not | removed, see [[../THEORY/03-ecology-infrastructure/ecology#retired-session-11-prompts-readings-and-practical|ecology]] | Ecology taught in Session 01 Block 5; student input "ecology of AI" in **06**; refusal and kill switch as optional practice in **06** |
