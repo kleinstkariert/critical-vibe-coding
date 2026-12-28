@@ -6,7 +6,7 @@ canonical: true
 
 # Template: interface score
 
-*Instructions. One page for Session 06. Optional. Write what you intend, then compare it with what the system really does. Check it against the real `SCHEMA.md` and the real tool list. Delete these lines when you are done.*
+*Instructions. Write what you intend, then compare it with what the system really does. Check it against the real `SCHEMA.md` and the real tool list. Delete these lines when you are done.*
 
 Guide: [interface score](../PROJECT-WORK/05_interface-score.md)
 

@@ -18,7 +18,7 @@ The templates follow the order of the course. They do not require one agent arch
 | 4 | [Midpoint check](midpoint-check.md) | The system as it stands. Not Session 04 | [Project path](../PROJECT-WORK/02_project-path.md#midpoint) |
 | 5 | [Provenance note and process log](provenance-note-and-log.md) | The record of task, model, tools, decisions and outcome | [Provenance](../PROJECT-WORK/03_provenance.md) |
 | 6 | [Verification plan](verification-plan.md) | How you check the result | [Verification](../PROJECT-WORK/04_verification.md) |
-| 7 | [Interface score](interface-score.md) | One page on how the agent meets you. Session 06, optional | [Interface score](../PROJECT-WORK/05_interface-score.md) |
+| 7 | [Interface score](interface-score.md) | One page on how the agent meets you. Optional | [Interface score](../PROJECT-WORK/05_interface-score.md) |
 | 8 | [Final presentation](final-presentation.md) | Session 08 | [Project path](../PROJECT-WORK/02_project-path.md#final) |
 | 9 | [Critical reflection](critical-reflection.md) | The short text on what the system did to the work | [Reflection](../PROJECT-WORK/06_reflection.md) |
 

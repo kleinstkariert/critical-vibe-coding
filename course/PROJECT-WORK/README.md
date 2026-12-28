@@ -18,7 +18,7 @@ The documents do not require one agent architecture. A student who works with He
 | 2 | [Project path](02_project-path.md) | Manifesto, proposal, midpoint and final in one table | [Proposal](../templates/project-proposal.md), [midpoint](../templates/midpoint-check.md), [final](../templates/final-presentation.md) |
 | 3 | [Provenance and process log](03_provenance.md) | The record of task, model, tools, decisions and outcome, with the running log | [Provenance note and log](../templates/provenance-note-and-log.md) |
 | 4 | [Verification](04_verification.md) | How you check the result | [Verification plan](../templates/verification-plan.md) |
-| 5 | [Interface score](05_interface-score.md) | Scaffold for Session 06 and later. Optional | [Interface score](../templates/interface-score.md) |
+| 5 | [Interface score](05_interface-score.md) | Optional scaffold. A way to check your own system | [Interface score](../templates/interface-score.md) |
 | 6 | [Reflection](06_reflection.md) | The critical reflection, with prompts and reading | [Critical reflection](../templates/critical-reflection.md) |
 
 Steps 3 and 4 start at the midpoint and continue until the final. Step 6 is due at the end.
