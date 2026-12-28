@@ -15,7 +15,7 @@ Source types: [[../../course/REFERENCES/bibliography#source-types]]. A label nam
 Prices move weekly — re-check before telling students a number. Currency roughly **USD/EUR street / MSRP class, mid–late 2026** unless noted.
 
 **Session home:** [[../../course/SESSIONS/03-practical-install]] · student howto [[../../course/PRACTICE/04-local-and-cloud/howto-local-llm-hardware]]  
-Also pointed from: session [[../../course/SESSIONS/02-agent-harness-and-wiki-architecture]] (model landscape preview) · [[../../course/SESSIONS/06-agent-as-interface]] (ecology input, not build guide) · [[../../course/PRACTICE/03-models-and-providers/prompting-guide-for-critical-vibe-coding]] §28 · [[../../course/PRACTICE/04-local-and-cloud/howto-local-llm-hardware]].
+Also pointed from: session [[../../course/SESSIONS/02-agent-harness-and-wiki-architecture]] (model landscape preview) · [[../../course/SESSIONS/06-danger-and-ecology-of-AI]] (ecology input, not build guide) · [[../../course/PRACTICE/03-models-and-providers/prompting-guide-for-critical-vibe-coding]] §28 · [[../../course/PRACTICE/04-local-and-cloud/howto-local-llm-hardware]].
 
 Hermes docs (software side): [Local Models](https://hermes-agent.nousresearch.com/docs/user-guide/local-models) · [Ollama guide](https://hermes-agent.nousresearch.com/docs/guides/local-ollama-setup) · [Providers](https://hermes-agent.nousresearch.com/docs/integrations/providers)
 

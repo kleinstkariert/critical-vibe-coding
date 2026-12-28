@@ -9,7 +9,7 @@ canonical: false
 # Session 05. Community, pitches, and records (did not run)
 
 **This session did not run.** The lecturer was ill. Its required blocks moved to
-[Session 06](06-agent-as-interface.md): the student input on how dangerous AI is, and the
+[Session 06](06-danger-and-ecology-of-AI.md): the student input on how dangerous AI is, and the
 elevator pitches. The community question also moved there. The assessments and
 spec-plan-execution block is held in reserve.
 

@@ -463,7 +463,7 @@ AgentCraft is a different kind of tool. It does not edit code itself, and it is 
 
 - *claim (README and foreman README):* every task runs in its own git worktree. Nothing merges without your click. Agents never push, and the tool blocks git network access through git settings, not only a command filter. Risky commands become in-game permission prompts.
 - *verified fact (foreman README):* the document itself says the git block "is not a sandbox", because code an agent runs could drop the variables on purpose. This check did not test any of these controls.
-- *technical suggestion:* treat AgentCraft as a design example for the question "what does an interface for several agents look like". It fits [Session 06, agent as interface](../../course/SESSIONS/06-agent-as-interface.md). It is not a recommended install for this course. It needs Java 25, Node 22, Minecraft: Java Edition and paid model access.
+- *technical suggestion:* treat AgentCraft as a design example for the question "what does an interface for several agents look like". It fits [Session 06, agent as interface](../../course/SESSIONS/06-danger-and-ecology-of-AI.md). It is not a recommended install for this course. It needs Java 25, Node 22, Minecraft: Java Edition and paid model access.
 
 ---
 

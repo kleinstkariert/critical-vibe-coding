@@ -18,7 +18,7 @@ Doubt and refusal are valid positions. See [seminar](../../SEMINAR.md).
 |---|---|
 | [01 welcome and landscape lecture](../../SESSIONS/lectures/01-welcome-landscape-lecture.md) | Refusal is one of five pressures on art work: AI use becomes the default, and knowing when not to use it is a skill. |
 | [Media-art workflows](../../PRACTICE/07-creative-stacks/media-art-workflows.md) | The refusal row of the pressures table, the optional refusal week (give up one convenient cloud feature for a week and write down what it cost), and the question "when is refusal a better artistic move than a better model?" |
-| [06 agent as interface](../../SESSIONS/06-agent-as-interface.md) | Refusal is an interface decision. A kill switch in the schema and a checklist of when AI is unnecessary belong in the [interface score](../../PROJECT-WORK/05_interface-score.md). |
+| [06 agent as interface](../../SESSIONS/06-danger-and-ecology-of-AI.md) | Refusal is an interface decision. A kill switch in the schema and a checklist of when AI is unnecessary belong in the [interface score](../../PROJECT-WORK/05_interface-score.md). |
 | [Labour](../02-labour-authorship/labour.md) | The optional exercise to refuse one cloud feature for a week and document the cost. |
 | [Ecology](../03-ecology-infrastructure/ecology.md) | When not to use AI, and what local and open models change. |
 | [Critical reflection](../../PROJECT-WORK/06_reflection.md) | Where your own refusal goes into the final presentation. |

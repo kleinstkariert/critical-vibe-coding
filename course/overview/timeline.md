@@ -77,8 +77,8 @@ Decision of 9 Nov 2026: eight sessions. Plans the eight sessions replace are rem
 | 3 | **Practical install**: optional join-in light Hermes Desktop install (no Docker); hardware paths, locally runnable models and prompting as reading | Closed versus open weights as power | [03 practical install](../SESSIONS/03-practical-install.md) · [local gpu hardware for llms](../../research/software&DataManagement/local-gpu-hardware-for-llms.md) |
 | 4 | Counter-strategies, then structures (folders, sandbox, VM, systems) | none | [04 counter-strategies](../SESSIONS/04-counter-strategies.md) · [Input 1](../SESSIONS/lectures/04-counter-strategies/Input-1-Counter-strategies.md) · [Input 2](../SESSIONS/lectures/04-counter-strategies/Input-2-Agent-system.md) |
 | 5 | Community, pitches, and records (**did not run**) | How dangerous is AI really? (moved to Session 06) | [05 community and records](../SESSIONS/05-community-and-records.md) · [Input 2](../SESSIONS/lectures/05-community-and-records/Input-2-Records-spec-plan.md) |
-| 6 | Community, two inputs, and the writing room (10:00 to 12:30, no break) | How dangerous is AI really? then the ecology of AI | [06 community, two inputs, and the writing room](../SESSIONS/06-agent-as-interface.md) |
-| 7 | *To be decided.* Proposal: coding with agents across creative stacks | Privacy: what happens with the data? | [07 coding and creative stacks](../SESSIONS/07-coding-and-creative-stacks.md) |
+| 6 | Danger and ecology of AI (10:00 to 12:30, no break) | How dangerous is AI really? then the ecology of AI | [06 danger and ecology of AI](../SESSIONS/06-danger-and-ecology-of-AI.md) |
+| 7 | Coding with agents across creative stacks (10:00 to 12:30, no break) | Privacy: what happens with the data? | [07 coding and creative stacks](../SESSIONS/07-coding-and-creative-stacks.md) |
 | 8 | *Proposal:* final presentations + closing check-in | none | [08 final presentations](../SESSIONS/08-final-presentations.md) |
 
 *Crowding:* eight sessions are tight. Sessions 02 and 05 are the densest; their files name what moves to homework. Analysis: [course rhythm](course-rhythm.md#5-crowding).
@@ -126,7 +126,7 @@ Primary URLs: [Karpathy gist](https://gist.github.com/karpathy/442a6bf555914893e
 ## Still missing (open)
 
 - [ ] Exact semester calendar / room / ECTS
-- [ ] Session 07 focus and Session 08 format (proposals in the session files)
+- [ ] Session 08 format (proposal in the session file)
 - [ ] Student group size for the five input slots
 - [x] Reading list: [references](../REFERENCES/bibliography.md) · Session 01 deep dives
 - [ ] Model cost guidance for students
@@ -147,8 +147,8 @@ The course had 13 sessions before 9 Nov 2026. This table shows where each old se
 | 04 Local hardware and open LLMs | `../SESSIONS/03-practical-install.md` | **03**, renamed |
 | 05 Knowledge base, phone, Discord | removed | The old page is in [the archive](../../archive/05-knowledge-base-phone-discord.md). Live **05** is community, pitches, and records. |
 | 06 MCP and tools | removed, see [[../PRACTICE/06-mcp-and-tools/what-is-mcp#cad-and-3d-servers-table-from-retired-session-06|what is mcp]] | MCP stays in the practice note. It is not live Session 05. The CAD/3D table stays in what is mcp and is linked from 07 |
-| 07 Agent as interface | `../SESSIONS/06-agent-as-interface.md` | **06**, renamed; adds "as material, as canvas" |
-| 08 Agents across creative stacks | `../SESSIONS/07-coding-and-creative-stacks.md` | **07**, renamed; coding added (proposal, to be decided) |
+| 07 Agent as interface | `../SESSIONS/06-danger-and-ecology-of-AI.md` | **06**, renamed; adds "as material, as canvas" |
+| 08 Agents across creative stacks | `../SESSIONS/07-coding-and-creative-stacks.md` | **07**, renamed; coding added |
 | 09 Midpoint demo and proposal | `../SESSIONS/04-counter-strategies.md` | **04** is counter-strategies and structures, not that demo |
 | 10 Authorship, labour, platforms | removed, see [[../THEORY/02-labour-authorship/labour#retired-session-10-prompts-readings-and-practical|labour]] | Labour taught in Session 01 Block 6; privacy and data as the student input in **07**; provenance stays in the project pages, not in **04** |
 | 11 Ecology, when not | removed, see [[../THEORY/03-ecology-infrastructure/ecology#retired-session-11-prompts-readings-and-practical|ecology]] | Ecology taught in Session 01 Block 5; student input "ecology of AI" in **06**; refusal and kill switch as optional practice in **06** |

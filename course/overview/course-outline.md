@@ -67,8 +67,8 @@ Outcome 1 names a *reference implementation*. It is not the assessed architectur
 | 3 | Practical install (optional join-in), hardware and prompting as reading | Closed versus open weights as power | Ready-made (Apple/Spark), DIY GPU / multi-GPU split, locally runnable models versus RAM; prompting; chat versus reasoning. [03 practical install](../SESSIONS/03-practical-install.md) · [install windows](../PRACTICE/01-harness-and-agents/install-windows.md) · [install linux](../PRACTICE/01-harness-and-agents/install-linux.md) · [install mac](../PRACTICE/01-harness-and-agents/install-mac.md) · [howto local llm hardware](../PRACTICE/04-local-and-cloud/howto-local-llm-hardware.md) · [Prompting Guide for Critical Vibe Coding](../PRACTICE/03-models-and-providers/prompting-guide-for-critical-vibe-coding.md) |
 | 4 | Counter-strategies and structures | none | Check-in: name your counter strategies to cope with AI. Input 1: counter-strategies. Input 2: folders, sandbox, VM, systems. [04 counter-strategies](../SESSIONS/04-counter-strategies.md) · [Input 1](../SESSIONS/lectures/04-counter-strategies/Input-1-Counter-strategies.md) · [Input 2](../SESSIONS/lectures/04-counter-strategies/Input-2-Agent-system.md) |
 | 5 | Community, pitches, and records (**did not run**, lecturer ill) | How dangerous is AI really? | Plan kept as a record. Its danger input, pitches and community question moved to Session 06. [05 community and records](../SESSIONS/05-community-and-records.md) · [Input 2](../SESSIONS/lectures/05-community-and-records/Input-2-Records-spec-plan.md) |
-| 6 | Community, two inputs, and the writing room (10:00 to 12:30, no break) | How dangerous is AI really? then the ecology of AI | News ticker; check-in; community question and suggestions; input 1 with Q&A; input 2 with Q&A; elevator pitches; handwritten writing room; check-out and forecast. Agent as interface is deferred to a replacement date. [06 community, two inputs, and the writing room](../SESSIONS/06-agent-as-interface.md) |
-| 7 | Coding with agents across creative stacks (*proposal, TBD*) | Privacy: what happens with the data? | Vibe coding critically; code, node, GUI, 3D/CAD, fab. [07 coding and creative stacks](../SESSIONS/07-coding-and-creative-stacks.md) |
+| 6 | Danger and ecology of AI (10:00 to 12:30, no break) | How dangerous is AI really? then the ecology of AI | News ticker; check-in; community question and suggestions; input 1 with Q&A; input 2 with Q&A; elevator pitches; handwritten writing room; check-out and forecast. Agent as interface is deferred to a replacement date. [06 danger and ecology of AI](../SESSIONS/06-danger-and-ecology-of-AI.md) |
+| 7 | Coding with agents across creative stacks (10:00 to 12:30, no break) | Privacy: what happens with the data? | Assessments and spec, plan, ADR files (held from Session 06); coding with agents across stacks; studio; handwritten writing room; check-out. [07 coding and creative stacks](../SESSIONS/07-coding-and-creative-stacks.md) |
 | 8 | **Final presentations** (*proposal*) | none | Architecture + use + reflection; closing check-in. [08 final presentations](../SESSIONS/08-final-presentations.md) |
 
 Rhythm and student groups: [course rhythm](course-rhythm.md). Tables the eight sessions still use are in the [timeline appendix](timeline.md#where-the-old-13-session-plan-went).
@@ -118,7 +118,7 @@ Peer-course patterns (not required texts): HKUST AMCC6500; Birkbeck Critical and
 ## Still open (*todo*)
 
 - Exact calendar, room, ECTS
-- Session 07 focus (proposal: coding with agents) and Session 08 (proposal: finals)
+- Session 08 (proposal: finals)
 - Student group size for the five input slots
 - Model cost guidance for students
 - Whether a shared class wiki sits beside personal vaults

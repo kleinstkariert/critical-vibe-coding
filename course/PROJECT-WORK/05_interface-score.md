@@ -6,7 +6,7 @@ canonical: true
 
 # Interface score
 
-*Scaffold for Session 06 and later.* Use it when you reach [06 agent as interface](../SESSIONS/06-agent-as-interface.md). It is not a week-1 task, and it is not part of the required [minimum path](01_minimum-path.md). It is a useful way to check your own system.
+*Scaffold for Session 06 and later.* Use it when you reach [06 agent as interface](../SESSIONS/06-danger-and-ecology-of-AI.md). It is not a week-1 task, and it is not part of the required [minimum path](01_minimum-path.md). It is a useful way to check your own system.
 
 An interface score is one page that says how your agent meets you and your work. Write what you intend, then compare it with what the system really does.
 

@@ -18,7 +18,7 @@ canonical: true
 
 
 
-Block 7 of [01 welcome landscape lecture](../../SESSIONS/lectures/01-welcome-landscape-lecture.md). What agents change in artistic work, and the practices this course uses to keep the work your own. Later sessions: [04](../../SESSIONS/04-counter-strategies.md) (counter-strategies and structures), [06](../../SESSIONS/06-agent-as-interface.md) (agent as interface, material, canvas), [07](../../SESSIONS/07-coding-and-creative-stacks.md) (coding and creative stacks). Flattening in depth: [flattening and the norm](../../THEORY/04-bias-flattening/flattening-and-the-norm.md) (student input, Session 02).
+Block 7 of [01 welcome landscape lecture](../../SESSIONS/lectures/01-welcome-landscape-lecture.md). What agents change in artistic work, and the practices this course uses to keep the work your own. Later sessions: [04](../../SESSIONS/04-counter-strategies.md) (counter-strategies and structures), [06](../../SESSIONS/06-danger-and-ecology-of-AI.md) (agent as interface, material, canvas), [07](../../SESSIONS/07-coding-and-creative-stacks.md) (coding and creative stacks). Flattening in depth: [flattening and the norm](../../THEORY/04-bias-flattening/flattening-and-the-norm.md) (student input, Session 02).
 
 
 
@@ -88,7 +88,7 @@ The slide (the lecturer's edit, 11 Nov 2026) names five: speed, democratization,
 
 
 
-*course position:* In this course the agent setup is artistic material, not only a means to produce outputs. An agent's interface is what you can ask, what it can touch, what it must refuse, and how it remembers. The schema file is the one place where the character of the agent is written down (Session [06](../../SESSIONS/06-agent-as-interface.md)).
+*course position:* In this course the agent setup is artistic material, not only a means to produce outputs. An agent's interface is what you can ask, what it can touch, what it must refuse, and how it remembers. The schema file is the one place where the character of the agent is written down (Session [06](../../SESSIONS/06-danger-and-ecology-of-AI.md)).
 
 
 
@@ -142,7 +142,7 @@ The slide (the lecturer's edit, 11 Nov 2026) names five: speed, democratization,
 
 | **Provenance note** | A short `provenance.md` per project, written by you: which model, which tools, who decided (how), who was paid, where it ran (local, cloud...). | final in [08](../../SESSIONS/08-final-presentations.md). Session 04 is not this note. |
 
-| **Interface score** | One page: the agent's roles, tools, memory and taboos. Compare it with the real schema and tool list. | [06](../../SESSIONS/06-agent-as-interface.md) |
+| **Interface score** | One page: the agent's roles, tools, memory and taboos. Compare it with the real schema and tool list. | [06](../../SESSIONS/06-danger-and-ecology-of-AI.md) |
 
 | **Human-only pages** | Your artistic voice lives in pages the agent may read but not write. Set this in the schema. | [05, archived](../../../archive/05-knowledge-base-phone-discord.md) |
 
@@ -150,7 +150,7 @@ The slide (the lecturer's edit, 11 Nov 2026) names five: speed, democratization,
 
 | **Refusal week** (optional, off the slide) | Give up one convenient cloud feature for a week. Write down what it cost you and what you gained. | archived: [old 11](../../THEORY/03-ecology-infrastructure/ecology.md#retired-session-11-prompts-readings-and-practical) |
 
-| **Kill switch** | A rule in the schema that stops the agent, and a checklist of when AI is unnecessary. | [06](../../SESSIONS/06-agent-as-interface.md) |
+| **Kill switch** | A rule in the schema that stops the agent, and a checklist of when AI is unnecessary. | [06](../../SESSIONS/06-danger-and-ecology-of-AI.md) |
 
 
 

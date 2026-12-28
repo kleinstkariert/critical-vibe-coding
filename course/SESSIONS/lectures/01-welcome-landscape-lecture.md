@@ -434,7 +434,7 @@ Your subscription costs about €20 a month. Who pays the rest? If the bubble bu
 
 
 
-High priority. **Deep dive:** [ecology](../../THEORY/03-ecology-infrastructure/ecology.md). Student input on the ecology of AI: Session [06](../06-agent-as-interface.md). Earlier full unit (archived): [11 local ecology when not](../../THEORY/03-ecology-infrastructure/ecology.md#retired-session-11-prompts-readings-and-practical). Research base: [data centers energy ecology economy](../../../research/data-centers-energy-ecology-economy.md).
+High priority. **Deep dive:** [ecology](../../THEORY/03-ecology-infrastructure/ecology.md). Student input on the ecology of AI: Session [06](../06-danger-and-ecology-of-AI.md). Earlier full unit (archived): [11 local ecology when not](../../THEORY/03-ecology-infrastructure/ecology.md#retired-session-11-prompts-readings-and-practical). Research base: [data centers energy ecology economy](../../../research/data-centers-energy-ecology-economy.md).
 
 
 

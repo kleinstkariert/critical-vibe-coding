@@ -1,12 +1,12 @@
 ---
-title: Session 06. Community, two inputs, and the writing room
+title: Session 06. Danger and ecology of AI
 session: 6
 updated: 2026-12-22
 status: current
 canonical: true
 ---
 
-# Session 06. Community, two inputs, and the writing room
+# Session 06. Danger and ecology of AI
 
 This session carries the two blocks that Session 05 could not deliver: the student input on how dangerous AI is, and the elevator pitches. It also carries the community question and its own student input on the ecology of AI, the handwritten writing room and the check-out. The slot is longer than usual and has no break.
 
@@ -27,19 +27,18 @@ Parent: [timeline](../overview/timeline.md) · Rhythm: [course rhythm](../overvi
 
 | Clock | Block | Minutes |
 |---|---|---|
-| **10:00 to 10:02** | News ticker from the archive | 2 |
-| **10:02 to 10:22** | Check-in (listen only, standard prompt) | 20 |
-| **10:22 to 10:47** | How do we set up OUR community? Collect the suggestions | 25 |
-| **10:47 to 11:02** | Student input 1: **how dangerous is AI really?** | 15 |
-| **11:02 to 11:12** | Q&A on input 1 | 10 |
-| **11:12 to 11:27** | Student input 2: **the ecology of AI** | 15 |
-| **11:27 to 11:35** | Q&A on input 2 | 8 |
-| **11:35 to 11:55** | Elevator pitches, max 1 minute each | 20 |
-| **11:55 to 12:10** | Writing room: the manifesto, by hand, in silence | 15 |
-| **12:10 to 12:25** | Check-out round, then the forecast for Session 07 | 15 |
-| **12:25 to 12:30** | Buffer | 5 |
+| **10:00 to 10:05** | News ticker from the archive | 5 |
+| **10:05 to 10:30** | Check-in (listen only, standard prompt) | 25 |
+| **10:30 to 10:50** | How do we set up OUR community? Collect the suggestions | 20 |
+| **10:50 to 11:10** | Student input 1: **how dangerous is AI really?** | 20 |
+| **11:10 to 11:20** | Q&A on input 1 | 10 |
+| **11:20 to 11:40** | Student input 2: **the ecology of AI** | 20 |
+| **11:40 to 11:50** | Q&A on input 2 | 10 |
+| **11:50 to 12:15** | Elevator pitches, max 1 minute each | 25 |
+| **12:15 to 12:30** | Writing room: the manifesto, by hand, in silence | 15 |
 
-## News ticker (2 minutes)
+
+## News ticker (5 minutes)
 
 The class opens with a read of the latest AI news. The items come from the course news archive in the teacher vault. The lecturer picks the items before the session. The ticker is an output of the archive. Setting up the archive and its 24/7 agent is separate work and is not a block of this session.
 
@@ -49,11 +48,11 @@ Standard prompt only: how am I here today? Listen only: [course rhythm](../overv
 
 ## How do we set up OUR community?
 
-About 25 minutes. A discussion, not a deck. What would a shared space for this course need, and where could it live. The output is a list of suggestions. The lecturer forwards them to the entities that can help build the infrastructure. The cancelled community-agent presentation stays in [the archive](../../archive/05-community-workflows/).
+About 20 minutes. A discussion, not a deck. What would a shared space for this course need, and where could it live. The output is a list of suggestions. The lecturer forwards them to the entities that can help build the infrastructure. The cancelled community-agent presentation stays in [the archive](../../archive/05-community-workflows/).
 
 ## Student input 1: how dangerous is AI really?
 
-About 15 minutes, then Q&A. Case: the Hugging Face incident (July 2026).
+About 20 minutes, then Q&A. Case: the Hugging Face incident (July 2026).
 
 - Hugging Face: https://huggingface.co/blog/security-incident-july-2026
 - OpenAI: https://openai.com/index/hugging-face-incident-and-the-road-ahead/
@@ -61,11 +60,11 @@ About 15 minutes, then Q&A. Case: the Hugging Face incident (July 2026).
 
 ## Student input 2: the ecology of AI
 
-About 15 minutes, then Q&A. Energy, water, gas, land and neighbours. What can we know, and what is hidden behind shell companies and NDAs? Who lives next to the campus that serves your prompts? Starting points: [ecology](../THEORY/03-ecology-infrastructure/ecology.md) · [data centers energy ecology economy](../../research/data-centers-energy-ecology-economy.md) · archived full unit [11 local ecology when not](../THEORY/03-ecology-infrastructure/ecology.md#retired-session-11-prompts-readings-and-practical).
+About 20 minutes, then Q&A. Energy, water, gas, land and neighbours. What can we know, and what is hidden behind shell companies and NDAs? Who lives next to the campus that serves your prompts? Starting points: [ecology](../THEORY/03-ecology-infrastructure/ecology.md) · [data centers energy ecology economy](../../research/data-centers-energy-ecology-economy.md) · archived full unit [11 local ecology when not](../THEORY/03-ecology-infrastructure/ecology.md#retired-session-11-prompts-readings-and-practical).
 
 ## Elevator pitches
 
-About 20 minutes. Each person gives a short pitch, max 1 minute, of the project they want to hand in at the end. The required system is [minimum path](../PROJECT-WORK/01_minimum-path.md). The proposal pages are [project path](../PROJECT-WORK/02_project-path.md).
+About 25 minutes. Each person gives a short pitch, max 1 minute, of the project they want to hand in at the end. The required system is [minimum path](../PROJECT-WORK/01_minimum-path.md). The proposal pages are [project path](../PROJECT-WORK/02_project-path.md).
 
 ## Writing room
 

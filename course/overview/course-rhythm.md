@@ -68,7 +68,7 @@ Topics are fixed (9 Nov 2026) and chosen by the groups at the end of Session 01.
 | 04 | *No student-group input.* The class was a different check-in, then two teacher decks. | | Counter-strategies, then structures (folders, sandbox, VM, systems). [04 counter-strategies](../SESSIONS/04-counter-strategies.md) |
 | **05** | **Did not run** (lecturer ill). Its input on danger and its pitches moved to Session 06. | [05 community and records](../SESSIONS/05-community-and-records.md) | — |
 | **06** | **How dangerous is AI really?** (from Session 05) then **the ecology of AI**. Case: the Hugging Face incident (July 2026). | [visions fears regulation](../THEORY/06-danger-and-risk/visions-fears-regulation.md) · [ecology](../THEORY/03-ecology-infrastructure/ecology.md) · [data centers energy ecology economy](../../research/data-centers-energy-ecology-economy.md) | Community question, pitches, writing room, check-out. Agent as interface is deferred to a replacement date |
-| **07** | **Privacy: what happens with the data?** | [eu ai act and datenschutz](../THEORY/05-privacy-regulation/eu-ai-act-and-datenschutz.md#decision-questions) · [default setup](../PRACTICE/01-harness-and-agents/default-setup.md) §3 | Coding with agents across creative stacks (*proposal*) |
+| **07** | **Privacy: what happens with the data?** | [eu ai act and datenschutz](../THEORY/05-privacy-regulation/eu-ai-act-and-datenschutz.md#decision-questions) · [default setup](../PRACTICE/01-harness-and-agents/default-setup.md) §3 | Coding with agents across creative stacks |
 | 08 | *No input:* final presentations | | Finals |
 
 Suggested question stems (groups pick one and go deep):
@@ -108,7 +108,7 @@ No student input. The check-in still runs. The rest is the final presentations.
 
 ### Session 06 (exception, 2026-12-22)
 
-**10:00 to 12:30, no break.** Session 05 did not run, so this session carries the two blocks it could not deliver: the student input on danger and the elevator pitches. It also carries the community question, its own input on the ecology of AI, the handwritten writing room and the check-out. The Session 06 theme, agent as interface, is deferred to a replacement date. Clock: [06 community, two inputs, and the writing room](../SESSIONS/06-agent-as-interface.md).
+**10:00 to 12:30, no break.** Session 05 did not run, so this session carries the two blocks it could not deliver: the student input on danger and the elevator pitches. It also carries the community question, its own input on the ecology of AI, the handwritten writing room and the check-out. The Session 06 theme, agent as interface, is deferred to a replacement date. Clock: [06 danger and ecology of AI](../SESSIONS/06-danger-and-ecology-of-AI.md).
 
 ---
 

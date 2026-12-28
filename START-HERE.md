@@ -36,8 +36,8 @@ Details: [SEMINAR](SEMINAR.md) and [course rhythm](course/overview/course-rhythm
 | 3 | [Practical install, open models, prompting](course/SESSIONS/03-practical-install.md) | Closed versus open weights as power |
 | 4 | [Counter-strategies, then structures](course/SESSIONS/04-counter-strategies.md) | None |
 | 5 | [Community, pitches, and records](course/SESSIONS/05-community-and-records.md) | How dangerous is AI really? |
-| 6 | [Agent as interface, as material, as canvas](course/SESSIONS/06-agent-as-interface.md) | The ecology of AI |
-| 7 | [Coding with agents across creative stacks (proposal)](course/SESSIONS/07-coding-and-creative-stacks.md) | Privacy: what happens with the data? |
+| 6 | [Danger and ecology of AI](course/SESSIONS/06-danger-and-ecology-of-AI.md) | How dangerous is AI really? then the ecology of AI |
+| 7 | [Coding with agents across creative stacks](course/SESSIONS/07-coding-and-creative-stacks.md) | Privacy: what happens with the data? |
 | 8 | [Final presentations (proposal)](course/SESSIONS/08-final-presentations.md) | None |
 
 Full list: [SESSIONS](course/SESSIONS/README.md). Milestones: [timeline](course/overview/timeline.md).
